@@ -2,6 +2,391 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/ocasio-cortez-senate-run-2028-schumer-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Ocasio-Cortez Announces 2028 Senate Run to Replace Schumer, Passing on a Presidential Bid</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/doj-indicts-megaspeed-executive-nvidia-chips-china-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Justice Department Charges Megaspeed Executive in Scheme to Divert Nvidia AI Chips to China</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/pelosi-farewell-address-congress-40-years-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Pelosi Bids Farewell to Congress After Nearly 40 Years: &#x27;I Am Proud of My Wounds&#x27;</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/eeoc-ends-eeo-1-workforce-race-sex-reporting-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>EEOC Votes 2-1 to End Six Decades of Workforce Race and Sex Reporting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/steven-cheung-leaves-white-house-communications-director-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>White House Communications Director Steven Cheung to Leave at the Start of the New Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/houthi-strike-kingdom-tower-riyadh-13-injured-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Houthi Strike Hits Riyadh&#x27;s Kingdom Tower, Wounding 13 in Third Attack on a Capital Landmark in a Week</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/nigeria-130-kidnapped-schoolchildren-freed-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Nigeria Frees Final 130 Kidnapped Schoolchildren, Officials Say — Ending a Three-Week Ordeal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/thailand-cambodia-border-fighting-airstrikes-ceasefire-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Thailand Launches Airstrikes on Cambodia as Border Fighting Shatters the Trump-Brokered Ceasefire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/somalia-baidoa-fighting-third-day-dozens-killed-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Fighting in Somalia&#x27;s Baidoa Enters a Third Day as Hospitals Struggle and Death Tolls Conflict</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/russia-overnight-attack-ukraine-prisoner-swap-christmas-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Russia Hammers Two Ukrainian Regions Overnight as U.S. Envoys Push a Prisoner Swap by Christmas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/house-votes-wednesday-stopgap-senate-rival-funding-package-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>House Votes Today on Stopgap Funding as Senate Pushes Rival Package Toward Friday Deadline</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/senate-rejects-block-saudi-nuclear-deal-50-49-vote-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Senate Rejects Bid to Block Trump&#x27;s Saudi Nuclear Deal in 50-49 Vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/epstein-files-missing-records-times-analysis-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Dozens of Records Are Missing From the Epstein Files, Times Analysis Finds</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/supreme-court-hears-third-country-deportation-arguments-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Supreme Court Hears Arguments on Trump&#x27;s Third-Country Deportations as 29,000 Removals Hang in the Balance</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/farm-bill-delays-snap-state-cost-share-2030-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Farm Bill Deal Delays States&#x27; Food-Stamp Cost Share Until 2030 as Conservatives Balk</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/fed-decision-day-rate-hike-expected-dot-plot-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Fed Decision Day Arrives With a Quarter-Point Hike All but Priced In — and the 2027 Dot Plot in Focus</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/lululemon-exits-footwear-revenue-falls-9-percent-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Lululemon to Quit Footwear as Revenue Falls 9% and Holiday Outlook Slumps</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/nvidia-delayed-10-q-deadline-today-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Nvidia&#x27;s Delayed 10-Q Is Due Today — and Missing the Deadline Would Put It in Noncompliance</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/rio-tinto-kennecott-copper-expansion-silver-stream-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Rio Tinto Bets $2.9 Billion on Utah Copper and Sells Kennecott&#x27;s Silver Stream for $2.75 Billion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/volkswagen-cuts-7500-jobs-revenue-forecast-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Volkswagen to Cut 7,500 Jobs and Take a €3.5 Billion Hit as It Slashes Its 2026 Forecast</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/anthropic-bans-claude-cryptography-research-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Anthropic Bans Claude From Helping Break Widely Used Encryption</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/google-nano-banana-3-image-model-layers-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Google&#x27;s Nano Banana 3 Turns Image Generation Into Real Photo Editing With Layers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/nemesiis-flaw-exploited-in-the-wild-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>&#x27;NemesIIS&#x27; Flaw That Lets One Web Request Take Over a Server Is Already Being Exploited</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/new-york-times-sues-grok-spacex-copyright-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>The New York Times Sues Musk&#x27;s Grok, Saying It Was Trained on Millions of Its Articles</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/ebay-ai-chatbot-toy-ban-toys-still-for-sale-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>eBay Banned AI Chatbot Toys for Kids — but Shoppers Can Still Buy Them Easily</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/pink-files-divorce-carey-hart-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Pink Files for Divorce From Carey Hart After Nearly 21 Years of Marriage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/national-film-registry-2026-avengers-finding-nemo-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>National Film Registry Adds &#x27;The Avengers,&#x27; &#x27;9 to 5&#x27; and &#x27;Finding Nemo&#x27; to Its 2026 Class</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/frank-miller-dies-69-dark-knight-returns-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Frank Miller, the Comic Book Visionary Behind &#x27;The Dark Knight Returns&#x27; and &#x27;Sin City,&#x27; Dies at 69</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/newjeans-return-duo-2027-album-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>NewJeans Will Return as a Duo in 2027, With Haerin and Hyein Carrying the Group&#x27;s Name</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/banksy-michael-caine-tribute-whitehall-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Banksy Turns Two Security Cameras Into Michael Caine&#x27;s Eyes in a New London Tribute</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/celtics-spurs-reach-nba-cup-final-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Celtics and Spurs Set Up a Star-Studded NBA Cup Final as Tatum and Wembanyama Shine</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/slavia-stun-bayern-barcelona-beat-man-city-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Slavia Prague Stun Bayern 5-3 in Munich as Barcelona Beat Man City to Go Top</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/nhl-roundup-mcdavid-70-points-tkachuk-hat-trick-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>McDavid Hits 70 Points as Oilers Top Wild, Tkachuk&#x27;s Hat Trick Powers Panthers in Big NHL Night</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/hall-of-fame-semifinalists-2027-manning-roethlisberger-gronkowski-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Roethlisberger, Gronkowski and Peterson Headline 25 Pro Football Hall of Fame Semifinalists</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/emmanuel-clase-convicted-pitch-rigging-trial-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>Guardians Closer Emmanuel Clase Convicted on All Counts in Pitch-Rigging Trial</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/pentagon-draft-order-halt-ukraine-aid-pull-troops-europe-shutdown-2026</loc>
     <news:news>
       <news:publication>
@@ -384,391 +769,6 @@
       </news:publication>
       <news:publication_date>2026-12-08</news:publication_date>
       <news:title>Devils Match Franchise Record With 9-2 Rout of Rangers as Evangelista Posts Six Points</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/fort-hood-shooter-hasan-executed-firing-squad-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Firing Squad Executes Fort Hood Shooter Nidal Hasan — First U.S. Military Execution in 65 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/schumer-wont-seek-reelection-2028-retires-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Schumer Passes the Baton: Senate Democratic Leader Won&#x27;t Seek Reelection in 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/ef3-tornado-siloam-springs-arkansas-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Midnight Tornado Rips Through Arkansas Town: Dozens Hurt, 200 Buildings Wrecked, No One Killed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/us-admits-own-aircraft-downed-f-16-hormuz-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>&#x27;Incorrect Targeting&#x27;: U.S. Admits Its Own Aircraft Downed F-16 Near Iran — Pentagon Drops &#x27;Friendly Fire&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-names-mike-waltz-press-secretary-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>From Signal Scandal to the Podium: Trump Taps Mike Waltz as Press Secretary</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/houthi-drone-strikes-riyadh-faisaliah-tower-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Houthi Drone Hits Riyadh&#x27;s Faisaliah Tower — Fifth Strike on a Capital Skyscraper in a Month</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/eisenkot-forms-government-succeed-netanyahu-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Eisenkot Tells Israel&#x27;s President He Has Formed a Government — Netanyahu&#x27;s Time as PM Nears Its End</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/gambia-barrow-wins-third-term-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Gambia&#x27;s Barrow Wins a Third Term — Beating His Old Rival by 37,552 Votes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/china-tunnel-truck-fire-kills-26-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Truck Fire in Chinese Highway Tunnel Kills 26 — Bus Passengers Trapped by Smoke</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/russia-strikes-ukraine-kaniv-dam-kills-12-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Russian Missiles Kill 12 Across Ukraine and Strike the Kaniv Dam</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/senate-shutdown-vote-monday-iran-war-limits-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Shutdown Showdown: Senate Votes Monday as Democrats Demand Limits on Trump&#x27;s Iran War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/epstein-files-bill-trump-desk-december-16-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>The Epstein Files Bill Is on Trump&#x27;s Desk — and the Clock Runs Out Dec. 16</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/hegseth-1-5-trillion-pentagon-budget-bare-minimum-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Hegseth Calls $1.5 Trillion Pentagon Budget &#x27;a Bare Minimum&#x27; as Iran War Drains U.S. Arsenals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/judge-strikes-down-refugee-detention-policy-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Judge Strikes Down Trump Policy That Could Have Detained 180,000 Refugees Awaiting Green Cards</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/cia-chief-iran-oil-revenue-gone-year-end-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>CIA Chief: Iran&#x27;s Oil Money Runs Dry by New Year&#x27;s Eve — First Time in 47 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/tesla-spacex-merger-called-off-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>The $3.4 Trillion Merger Is Off: Tesla and SpaceX Walk Away Over Price</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/nvidia-material-weaknesses-delays-10-q-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Nvidia Admits Its Financial Controls Failed — and Delays Its Quarterly Filing</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/wall-street-23-hour-trading-begins-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Wall Street Goes 23 Hours a Day — and Opens the New Era With a Sell-Off</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/blue-origin-raises-10-billion-140-billion-valuation-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Blue Origin Raises $10 Billion at a $140 Billion Valuation — Its First Outside Money Ever</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/lilly-retatrutide-beats-zepbound-weight-loss-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Lilly&#x27;s Next Weight-Loss Drug Beats Zepbound in Head-to-Head Trial — but With Harsher Side Effects</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/youtube-cuts-ai-songs-subscription-payouts-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>YouTube Cuts Fully AI-Made Songs From Subscription Payouts — &#x27;That Money Belongs With the Humans&#x27;</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/uk-parliament-bans-smart-glasses-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>UK Parliament Bans Smart Glasses From Today — Camera Wearables Out Across Westminster</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/apple-weighs-app-store-ai-agents-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Apple Is Weighing an App Store for AI Agents — and $40 Billion a Year Is at Stake</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/nsa-weighs-ai-cryptography-curbs-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>NSA Wants a First Look at Any Encryption Flaw AI Finds — and Three AI Labs Have Already Paused</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/qualcomm-ai-coprocessor-phones-mwc-2027-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Qualcomm Will Unveil a Dedicated AI Coprocessor for Phones at MWC 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/odyssey-leads-golden-globe-nominations-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>&#x27;The Odyssey&#x27; Leads Golden Globe Nominations With Nine — &#x27;Beef&#x27; Tops TV</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/hunger-games-tops-box-office-third-week-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>&#x27;Hunger Games&#x27; Tops the Box Office for a Third Week and Passes $500 Million Worldwide</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/beyond-the-spider-verse-trailer-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>First &#x27;Beyond the Spider-Verse&#x27; Trailer Drops — Miles Morales Faces the Prowler on Earth-42</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/la-critics-possible-love-best-film-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>L.A. Critics Crown &#x27;Possible Love&#x27; the Best Film of 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/tidal-purge-ai-generated-songs-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Tidal Will Delete Up to 29 Million AI-Made Songs Starting Wednesday</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/georgia-beats-texas-sec-championship-three-peat-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Georgia Beats Texas 34-17 for a Third Straight SEC Title</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/wake-forest-beats-miami-acc-title-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Wake Forest Stuns Miami 34-31 to Win Its First ACC Title in 20 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/cardinals-stun-eagles-39-38-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Cardinals End 12-Game Home Curse, Stun Eagles 39-38 on Two Late Interceptions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/patriots-stun-bills-26-24-devito-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Patriots Stun Bills 26-24, Stopping Josh Allen at the 1 to Snap Buffalo&#x27;s Seven-Game Win Streak</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/scheffler-wins-hero-woods-last-comeback-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-07</news:publication_date>
-      <news:title>Scheffler Wins the Hero as Woods Finishes Last in His Comeback</news:title>
     </news:news>
   </url>
 </urlset>

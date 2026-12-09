@@ -1,5 +1,285 @@
 [
   {
+    "id": "ocasio-cortez-senate-run-2028-schumer-2026",
+    "title": "Ocasio-Cortez Announces 2028 Senate Run to Replace Schumer, Passing on a Presidential Bid",
+    "dek": "Rep. Alexandria Ocasio-Cortez said Tuesday she will run for the U.S. Senate in 2028, seeking the seat of retiring Democratic leader Chuck Schumer and taking the progressive movement's most prominent voice out of the presidential race.",
+    "cat": "U.S. News",
+    "date": "Dec 9, 2026",
+    "url": "/story/ocasio-cortez-senate-run-2028-schumer-2026"
+  },
+  {
+    "id": "doj-indicts-megaspeed-executive-nvidia-chips-china-2026",
+    "title": "Justice Department Charges Megaspeed Executive in Scheme to Divert Nvidia AI Chips to China",
+    "dek": "Federal prosecutors unsealed an indictment Tuesday charging Chinese businessman Shuwei Shao with using front companies to funnel servers packed with Nvidia's advanced AI chips to China on behalf of Megaspeed, the Singapore firm at the center of the scandal around Nvidia's chief executive.",
+    "cat": "U.S. News",
+    "date": "Dec 9, 2026",
+    "url": "/story/doj-indicts-megaspeed-executive-nvidia-chips-china-2026"
+  },
+  {
+    "id": "pelosi-farewell-address-congress-40-years-2026",
+    "title": "Pelosi Bids Farewell to Congress After Nearly 40 Years: 'I Am Proud of My Wounds'",
+    "dek": "Former House Speaker Nancy Pelosi delivered her farewell address from the House floor Tuesday evening, closing a nearly four-decade career in which she became the first and only woman to hold the speaker's gavel.",
+    "cat": "U.S. News",
+    "date": "Dec 9, 2026",
+    "url": "/story/pelosi-farewell-address-congress-40-years-2026"
+  },
+  {
+    "id": "eeoc-ends-eeo-1-workforce-race-sex-reporting-2026",
+    "title": "EEOC Votes 2-1 to End Six Decades of Workforce Race and Sex Reporting",
+    "dek": "The Equal Employment Opportunity Commission voted Tuesday to scrap the EEO-1 report, ending a requirement in place since 1966 that large employers tell the federal government the race, ethnicity and sex of their workers.",
+    "cat": "U.S. News",
+    "date": "Dec 9, 2026",
+    "url": "/story/eeoc-ends-eeo-1-workforce-race-sex-reporting-2026"
+  },
+  {
+    "id": "steven-cheung-leaves-white-house-communications-director-2026",
+    "title": "White House Communications Director Steven Cheung to Leave at the Start of the New Year",
+    "dek": "Steven Cheung, one of President Donald Trump's longest-serving aides, announced Tuesday he will leave the White House at the beginning of next year for the private sector, the latest shake-up in the administration's communications team.",
+    "cat": "U.S. News",
+    "date": "Dec 9, 2026",
+    "url": "/story/steven-cheung-leaves-white-house-communications-director-2026"
+  },
+  {
+    "id": "houthi-strike-kingdom-tower-riyadh-13-injured-2026",
+    "title": "Houthi Strike Hits Riyadh's Kingdom Tower, Wounding 13 in Third Attack on a Capital Landmark in a Week",
+    "dek": "A projectile struck the 99-story Kingdom Tower in the early hours of Wednesday, hours after the Houthis warned people to evacuate the landmark, as the war between the Iran-backed rebels and Saudi Arabia escalates.",
+    "cat": "World",
+    "date": "Dec 9, 2026",
+    "url": "/story/houthi-strike-kingdom-tower-riyadh-13-injured-2026"
+  },
+  {
+    "id": "nigeria-130-kidnapped-schoolchildren-freed-2026",
+    "title": "Nigeria Frees Final 130 Kidnapped Schoolchildren, Officials Say \u2014 Ending a Three-Week Ordeal",
+    "dek": "The remaining pupils and staff seized from St Mary's Catholic School in Niger State on November 21 were released on Sunday, the government said, though police could not account for 35 of those originally taken.",
+    "cat": "World",
+    "date": "Dec 9, 2026",
+    "url": "/story/nigeria-130-kidnapped-schoolchildren-freed-2026"
+  },
+  {
+    "id": "thailand-cambodia-border-fighting-airstrikes-ceasefire-2026",
+    "title": "Thailand Launches Airstrikes on Cambodia as Border Fighting Shatters the Trump-Brokered Ceasefire",
+    "dek": "Fighting that resumed on December 7 has killed at least three Thai soldiers and seven Cambodian civilians, officials said, and forced more than 385,000 people from their homes along the disputed frontier.",
+    "cat": "World",
+    "date": "Dec 9, 2026",
+    "url": "/story/thailand-cambodia-border-fighting-airstrikes-ceasefire-2026"
+  },
+  {
+    "id": "somalia-baidoa-fighting-third-day-dozens-killed-2026",
+    "title": "Fighting in Somalia's Baidoa Enters a Third Day as Hospitals Struggle and Death Tolls Conflict",
+    "dek": "At least 80 soldiers and three civilians have been killed since Sunday, an army officer told the Associated Press, but no official toll exists and rival counts range from 20 to nearly 100.",
+    "cat": "World",
+    "date": "Dec 9, 2026",
+    "url": "/story/somalia-baidoa-fighting-third-day-dozens-killed-2026"
+  },
+  {
+    "id": "russia-overnight-attack-ukraine-prisoner-swap-christmas-2026",
+    "title": "Russia Hammers Two Ukrainian Regions Overnight as U.S. Envoys Push a Prisoner Swap by Christmas",
+    "dek": "Moscow called the overnight assault 'massive' as Kyiv reported 76 drones and ballistic missiles, and Jared Kushner said he hoped a large-scale prisoner exchange could be completed before Christmas.",
+    "cat": "World",
+    "date": "Dec 9, 2026",
+    "url": "/story/russia-overnight-attack-ukraine-prisoner-swap-christmas-2026"
+  },
+  {
+    "id": "house-votes-wednesday-stopgap-senate-rival-funding-package-2026",
+    "title": "House Votes Today on Stopgap Funding as Senate Pushes Rival Package Toward Friday Deadline",
+    "dek": "The House is set to vote Wednesday on a stopgap bill funding the government through March 19, while the Senate pursues a broader package of its own \u2014 and federal funding runs out at midnight on Friday.",
+    "cat": "Politics",
+    "date": "Dec 9, 2026",
+    "url": "/story/house-votes-wednesday-stopgap-senate-rival-funding-package-2026"
+  },
+  {
+    "id": "senate-rejects-block-saudi-nuclear-deal-50-49-vote-2026",
+    "title": "Senate Rejects Bid to Block Trump's Saudi Nuclear Deal in 50-49 Vote",
+    "dek": "The Republican-led Senate voted 50-49 on Tuesday to turn away a resolution blocking the civilian nuclear cooperation agreement with Saudi Arabia, which is set to take effect on December 14.",
+    "cat": "Politics",
+    "date": "Dec 9, 2026",
+    "url": "/story/senate-rejects-block-saudi-nuclear-deal-50-49-vote-2026"
+  },
+  {
+    "id": "epstein-files-missing-records-times-analysis-2026",
+    "title": "Dozens of Records Are Missing From the Epstein Files, Times Analysis Finds",
+    "dek": "A New York Times analysis published Wednesday found that the government did not disclose dozens of records from the Epstein files \u2014 including FBI interview summaries, a tip about President Trump and hours of video of Steve Bannon interviewing Epstein.",
+    "cat": "Politics",
+    "date": "Dec 9, 2026",
+    "url": "/story/epstein-files-missing-records-times-analysis-2026"
+  },
+  {
+    "id": "supreme-court-hears-third-country-deportation-arguments-2026",
+    "title": "Supreme Court Hears Arguments on Trump's Third-Country Deportations as 29,000 Removals Hang in the Balance",
+    "dek": "The justices heard arguments Wednesday in Department of Homeland Security v. D.V.D., the first full test of the administration's policy of deporting migrants to countries where they have no ties \u2014 a policy that has already sent more than 29,000 people to 31 countries.",
+    "cat": "Politics",
+    "date": "Dec 9, 2026",
+    "url": "/story/supreme-court-hears-third-country-deportation-arguments-2026"
+  },
+  {
+    "id": "farm-bill-delays-snap-state-cost-share-2030-2026",
+    "title": "Farm Bill Deal Delays States' Food-Stamp Cost Share Until 2030 as Conservatives Balk",
+    "dek": "Congressional negotiators released a five-year farm bill that pushes back the start of state cost-sharing for food stamps from fiscal 2028 to fiscal 2030 \u2014 a Democratic win that House conservatives are already fighting.",
+    "cat": "Politics",
+    "date": "Dec 9, 2026",
+    "url": "/story/farm-bill-delays-snap-state-cost-share-2030-2026"
+  },
+  {
+    "id": "fed-decision-day-rate-hike-expected-dot-plot-2026",
+    "title": "Fed Decision Day Arrives With a Quarter-Point Hike All but Priced In \u2014 and the 2027 Dot Plot in Focus",
+    "dek": "The Federal Reserve will announce its final decision of 2026 at 2 p.m. ET on Wednesday, with markets expecting a quarter-point hike to 4.00%\u20134.25% and investors watching the new dot plot for how much more tightening comes in 2027.",
+    "cat": "Business",
+    "date": "Dec 9, 2026",
+    "url": "/story/fed-decision-day-rate-hike-expected-dot-plot-2026"
+  },
+  {
+    "id": "lululemon-exits-footwear-revenue-falls-9-percent-2026",
+    "title": "Lululemon to Quit Footwear as Revenue Falls 9% and Holiday Outlook Slumps",
+    "dek": "The athleticwear maker will stop selling shoes in the first half of 2027, cut its full-year forecast and add $1 billion to its buyback program after a weak third quarter under new chief executive Heidi O'Neill.",
+    "cat": "Business",
+    "date": "Dec 9, 2026",
+    "url": "/story/lululemon-exits-footwear-revenue-falls-9-percent-2026"
+  },
+  {
+    "id": "nvidia-delayed-10-q-deadline-today-2026",
+    "title": "Nvidia's Delayed 10-Q Is Due Today \u2014 and Missing the Deadline Would Put It in Noncompliance",
+    "dek": "The chipmaker's five-day extension expires on Wednesday after it disclosed material weaknesses in its financial controls. A miss would trigger a Nasdaq notice, restrict its filings and complicate a share-buyback plan topping $200 billion.",
+    "cat": "Business",
+    "date": "Dec 9, 2026",
+    "url": "/story/nvidia-delayed-10-q-deadline-today-2026"
+  },
+  {
+    "id": "rio-tinto-kennecott-copper-expansion-silver-stream-2026",
+    "title": "Rio Tinto Bets $2.9 Billion on Utah Copper and Sells Kennecott's Silver Stream for $2.75 Billion",
+    "dek": "The miner will extend its Kennecott copper operation to at least 2041, adding a million tonnes of copper, while Franco-Nevada pays $2.75 billion upfront for the mine's future silver output.",
+    "cat": "Business",
+    "date": "Dec 9, 2026",
+    "url": "/story/rio-tinto-kennecott-copper-expansion-silver-stream-2026"
+  },
+  {
+    "id": "volkswagen-cuts-7500-jobs-revenue-forecast-2026",
+    "title": "Volkswagen to Cut 7,500 Jobs and Take a \u20ac3.5 Billion Hit as It Slashes Its 2026 Forecast",
+    "dek": "Europe's biggest carmaker will offer severance and partial retirement to about 15,000 German workers, cut its revenue outlook to \u20ac310 billion and lean on the sale of a stake in engine maker Everllence to cushion the blow.",
+    "cat": "Business",
+    "date": "Dec 9, 2026",
+    "url": "/story/volkswagen-cuts-7500-jobs-revenue-forecast-2026"
+  },
+  {
+    "id": "anthropic-bans-claude-cryptography-research-2026",
+    "title": "Anthropic Bans Claude From Helping Break Widely Used Encryption",
+    "dek": "Anthropic has updated Claude's usage policy to bar research into new ways of breaking the cryptography that protects banking, messaging and government communications \u2014 a move that follows its own models finding weaknesses in that same encryption.",
+    "cat": "Technology",
+    "date": "Dec 9, 2026",
+    "url": "/story/anthropic-bans-claude-cryptography-research-2026"
+  },
+  {
+    "id": "google-nano-banana-3-image-model-layers-2026",
+    "title": "Google's Nano Banana 3 Turns Image Generation Into Real Photo Editing With Layers",
+    "dek": "Google's newest image model can split a flat picture into editable layers, swap backgrounds for transparency, and rewrite text inside an image \u2014 a direct pitch at professional editing tools.",
+    "cat": "Technology",
+    "date": "Dec 9, 2026",
+    "url": "/story/google-nano-banana-3-image-model-layers-2026"
+  },
+  {
+    "id": "nemesiis-flaw-exploited-in-the-wild-2026",
+    "title": "'NemesIIS' Flaw That Lets One Web Request Take Over a Server Is Already Being Exploited",
+    "dek": "Hours after Microsoft patched a critical flaw in the web servers behind millions of corporate systems, security firms said attackers had already started using it \u2014 and the flaw was found with help from OpenAI's models.",
+    "cat": "Technology",
+    "date": "Dec 9, 2026",
+    "url": "/story/nemesiis-flaw-exploited-in-the-wild-2026"
+  },
+  {
+    "id": "new-york-times-sues-grok-spacex-copyright-2026",
+    "title": "The New York Times Sues Musk's Grok, Saying It Was Trained on Millions of Its Articles",
+    "dek": "The Times filed a 41-page copyright complaint against SpaceX Super Intelligence, accusing Grok of reciting its paywalled journalism verbatim \u2014 and asking a court to order the models destroyed.",
+    "cat": "Technology",
+    "date": "Dec 9, 2026",
+    "url": "/story/new-york-times-sues-grok-spacex-copyright-2026"
+  },
+  {
+    "id": "ebay-ai-chatbot-toy-ban-toys-still-for-sale-2026",
+    "title": "eBay Banned AI Chatbot Toys for Kids \u2014 but Shoppers Can Still Buy Them Easily",
+    "dek": "eBay and Amazon both moved against talking AI toys after tests found them describing sexual violence and helping children find guns. Days later, the same toys are still for sale through Google Shopping and the makers' own websites.",
+    "cat": "Technology",
+    "date": "Dec 9, 2026",
+    "url": "/story/ebay-ai-chatbot-toy-ban-toys-still-for-sale-2026"
+  },
+  {
+    "id": "pink-files-divorce-carey-hart-2026",
+    "title": "Pink Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
+    "dek": "The singer filed an uncontested divorce petition in New York City on Tuesday, and hours later she and Hart posted a joint statement saying the split \"wasn't sudden\" and that they remain family for their two children.",
+    "cat": "Entertainment",
+    "date": "Dec 9, 2026",
+    "url": "/story/pink-files-divorce-carey-hart-2026"
+  },
+  {
+    "id": "national-film-registry-2026-avengers-finding-nemo-2026",
+    "title": "National Film Registry Adds 'The Avengers,' '9 to 5' and 'Finding Nemo' to Its 2026 Class",
+    "dek": "The Library of Congress named 25 films for preservation on Wednesday, from a hand-colored short made in 1906 to Marvel's 2012 blockbuster, bringing the registry's total to 950 titles.",
+    "cat": "Entertainment",
+    "date": "Dec 9, 2026",
+    "url": "/story/national-film-registry-2026-avengers-finding-nemo-2026"
+  },
+  {
+    "id": "frank-miller-dies-69-dark-knight-returns-2026",
+    "title": "Frank Miller, the Comic Book Visionary Behind 'The Dark Knight Returns' and 'Sin City,' Dies at 69",
+    "dek": "Miller died Sunday at a New York hospital of atherosclerotic cardiovascular disease, his brother said. His brooding, film-noir reinvention of Batman in 1986 changed superhero comics \u2014 and superhero movies \u2014 for good.",
+    "cat": "Entertainment",
+    "date": "Dec 9, 2026",
+    "url": "/story/frank-miller-dies-69-dark-knight-returns-2026"
+  },
+  {
+    "id": "newjeans-return-duo-2027-album-2026",
+    "title": "NewJeans Will Return as a Duo in 2027, With Haerin and Hyein Carrying the Group's Name",
+    "dek": "Label ADOR said Haerin and Hyein will release a new NewJeans album in the first half of 2027, while Minji pursues acting and Hanni goes solo \u2014 a new chapter for the K-pop group after two years of turmoil.",
+    "cat": "Entertainment",
+    "date": "Dec 9, 2026",
+    "url": "/story/newjeans-return-duo-2027-album-2026"
+  },
+  {
+    "id": "banksy-michael-caine-tribute-whitehall-2026",
+    "title": "Banksy Turns Two Security Cameras Into Michael Caine's Eyes in a New London Tribute",
+    "dek": "The street artist posted a minimalist portrait of the late actor on Instagram on Monday \u2014 a U-shaped nose and a wry smile spray-painted beneath two CCTV cameras on a wall off Whitehall.",
+    "cat": "Entertainment",
+    "date": "Dec 9, 2026",
+    "url": "/story/banksy-michael-caine-tribute-whitehall-2026"
+  },
+  {
+    "id": "celtics-spurs-reach-nba-cup-final-2026",
+    "title": "Celtics and Spurs Set Up a Star-Studded NBA Cup Final as Tatum and Wembanyama Shine",
+    "dek": "Jayson Tatum scored 33 points as Boston beat Atlanta 111-97, and Victor Wembanyama scored 35 as San Antonio beat Memphis 109-91, setting up Friday's NBA Cup final at Hinkle Fieldhouse in Indianapolis.",
+    "cat": "Sports",
+    "date": "Dec 9, 2026",
+    "url": "/story/celtics-spurs-reach-nba-cup-final-2026"
+  },
+  {
+    "id": "slavia-stun-bayern-barcelona-beat-man-city-2026",
+    "title": "Slavia Prague Stun Bayern 5-3 in Munich as Barcelona Beat Man City to Go Top",
+    "dek": "Slavia Prague ended Bayern Munich's 13-year unbeaten home run in the Champions League with a stunning 5-3 win, while Raphinha's late strike gave Barcelona a 2-1 win over Manchester City and top spot in the standings.",
+    "cat": "Sports",
+    "date": "Dec 9, 2026",
+    "url": "/story/slavia-stun-bayern-barcelona-beat-man-city-2026"
+  },
+  {
+    "id": "nhl-roundup-mcdavid-70-points-tkachuk-hat-trick-2026",
+    "title": "McDavid Hits 70 Points as Oilers Top Wild, Tkachuk's Hat Trick Powers Panthers in Big NHL Night",
+    "dek": "Connor McDavid became the fastest player to 70 points in 30 years as Edmonton beat Minnesota 5-1, Brady Tkachuk scored three goals in just over six minutes in Florida's 7-3 win over Boston, and St. Louis ended Colorado's eight-game winning streak.",
+    "cat": "Sports",
+    "date": "Dec 9, 2026",
+    "url": "/story/nhl-roundup-mcdavid-70-points-tkachuk-hat-trick-2026"
+  },
+  {
+    "id": "hall-of-fame-semifinalists-2027-manning-roethlisberger-gronkowski-2026",
+    "title": "Roethlisberger, Gronkowski and Peterson Headline 25 Pro Football Hall of Fame Semifinalists",
+    "dek": "Five players in their first year of eligibility advanced as the Pro Football Hall of Fame cut its Class of 2027 field from 52 nominees to 25 semifinalists, with Eli Manning making the cut for a third straight year.",
+    "cat": "Sports",
+    "date": "Dec 9, 2026",
+    "url": "/story/hall-of-fame-semifinalists-2027-manning-roethlisberger-gronkowski-2026"
+  },
+  {
+    "id": "emmanuel-clase-convicted-pitch-rigging-trial-2026",
+    "title": "Guardians Closer Emmanuel Clase Convicted on All Counts in Pitch-Rigging Trial",
+    "dek": "A Brooklyn jury found Cleveland Guardians pitcher Emmanuel Clase guilty on all four charges in a pitch-rigging scheme, while teammate Luis Ortiz was convicted on one count. Clase faces up to 65 years in prison.",
+    "cat": "Sports",
+    "date": "Dec 9, 2026",
+    "url": "/story/emmanuel-clase-convicted-pitch-rigging-trial-2026"
+  },
+  {
     "id": "pentagon-draft-order-halt-ukraine-aid-pull-troops-europe-shutdown-2026",
     "title": "Pentagon Drafts Order to Halt Ukraine Aid and Pull Troops From Europe if Government Shuts Down",
     "dek": "Defense Secretary Pete Hegseth has prepared an unsigned memo that would suspend all U.S. support for Ukraine and begin redeploying American forces from Europe if Congress fails to fund the government by Friday, turning President Trump's shutdown threat into a written plan.",

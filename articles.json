@@ -1,5 +1,285 @@
 [
   {
+    "id": "record-meth-precursor-seizure-468000-kilograms-2026",
+    "title": "U.S. Seizes Record 468,000 Kilograms of Meth Chemicals Bound for Mexican Cartels in Largest Bust in History",
+    "dek": "Federal agents intercepted more than 500 tons of precursor chemicals shipped from China that could have produced over 202,000 kilograms of methamphetamine worth more than $500 million, officials announced Tuesday.",
+    "cat": "U.S. News",
+    "date": "Dec 10, 2026",
+    "url": "/story/record-meth-precursor-seizure-468000-kilograms-2026"
+  },
+  {
+    "id": "pediatricians-early-measles-shots-infants-2026",
+    "title": "Pediatricians Urge Earlier Measles Shots for More Babies as U.S. Cases Near 7,000",
+    "dek": "The American Academy of Pediatrics says infants as young as 6 months should get an early MMR dose if they are traveling domestically or living near an outbreak \u2014 a widening of guidance as measles spreads across the country.",
+    "cat": "U.S. News",
+    "date": "Dec 10, 2026",
+    "url": "/story/pediatricians-early-measles-shots-infants-2026"
+  },
+  {
+    "id": "ai-attacks-hit-17-states-unemployment-systems-2026",
+    "title": "AI-Driven Attacks Hit Unemployment Systems in at Least 17 States, Forcing Seven to Take Portals Offline",
+    "dek": "A government official told the Associated Press the attacks began Friday and spiked fraudulent claims, including claims filed in the names of dead people, as states scrambled to protect claimants' data.",
+    "cat": "U.S. News",
+    "date": "Dec 10, 2026",
+    "url": "/story/ai-attacks-hit-17-states-unemployment-systems-2026"
+  },
+  {
+    "id": "columbus-ohio-mother-charged-murder-school-shooting-2026",
+    "title": "Ohio Mother Charged With Murder After Two Girls, 12 and 14, Are Shot Dead at a Columbus School Bus Stop",
+    "dek": "Alleshia De'One Young, 37, was ordered held on a $2 million bond after police said she opened fire during a fight involving her daughter outside Weinland Park Elementary School.",
+    "cat": "U.S. News",
+    "date": "Dec 10, 2026",
+    "url": "/story/columbus-ohio-mother-charged-murder-school-shooting-2026"
+  },
+  {
+    "id": "utah-judge-dismisses-douglas-carter-death-row-case-2026",
+    "title": "Utah Judge Throws Out Murder Case Against Douglas Carter After 41 Years on Death Row",
+    "dek": "DNA testing excluded the 71-year-old from the 1985 killing of Eva Olesen, and prosecutors said the evidence was no longer enough to take him to trial \u2014 though the dismissal leaves the door open to new charges.",
+    "cat": "U.S. News",
+    "date": "Dec 10, 2026",
+    "url": "/story/utah-judge-dismisses-douglas-carter-death-row-case-2026"
+  },
+  {
+    "id": "colombia-drone-attack-president-pasto-woman-killed-2026",
+    "title": "Drone Aimed at Colombia's President Misses His Helicopter and Kills a Woman in Pasto",
+    "dek": "An explosive-laden drone meant for President Abelardo de la Espriella's helicopter veered off course in the southwestern city of Pasto on Wednesday, killing a woman and critically wounding a man in a nearby neighbourhood.",
+    "cat": "World",
+    "date": "Dec 10, 2026",
+    "url": "/story/colombia-drone-attack-president-pasto-woman-killed-2026"
+  },
+  {
+    "id": "south-korea-impeaches-supreme-court-chief-justice-jo-2026",
+    "title": "South Korea's Parliament Impeaches Its Supreme Court Chief Justice for the First Time in History",
+    "dek": "The National Assembly voted 169-4 on Thursday to impeach Chief Justice Jo Hee-de, suspending him from duty and sending the case to the Constitutional Court in a clash over the judiciary's role in the fallout from the 2024 martial law crisis.",
+    "cat": "World",
+    "date": "Dec 10, 2026",
+    "url": "/story/south-korea-impeaches-supreme-court-chief-justice-jo-2026"
+  },
+  {
+    "id": "nipah-outbreak-telangana-five-dead-india-2026",
+    "title": "Nipah Virus Kills Five in India's Telangana as Hundreds Are Quarantined",
+    "dek": "A fifth person died of Nipah virus infection late on Wednesday in Telangana's first outbreak of the deadly virus, leaving 398 people in home quarantine and 294 in hospital isolation as neighbouring states stepped up surveillance.",
+    "cat": "World",
+    "date": "Dec 10, 2026",
+    "url": "/story/nipah-outbreak-telangana-five-dead-india-2026"
+  },
+  {
+    "id": "taganrog-attack-eight-killed-ukraine-strike-2026",
+    "title": "Ukrainian Missile and Drone Attack Kills Eight in Russia's Taganrog as City Declares a Day of Mourning",
+    "dek": "A daytime missile and drone attack on the southern Russian port city of Taganrog killed eight people and wounded 78 on Wednesday, damaging apartment blocks, a college and a factory in one of the heaviest single strikes reported inside Russia during the war.",
+    "cat": "World",
+    "date": "Dec 10, 2026",
+    "url": "/story/taganrog-attack-eight-killed-ukraine-strike-2026"
+  },
+  {
+    "id": "who-malaria-report-2026-cases-deaths-rise-2026",
+    "title": "Malaria Killed 634,000 People in 2025, Including 464,000 Children, as Global Progress Stalls, WHO Says",
+    "dek": "The World Health Organization's World Malaria Report 2026 estimates 287 million cases last year, with children under five accounting for nearly three in four deaths, and warns that funding covers barely more than a third of what is needed.",
+    "cat": "World",
+    "date": "Dec 10, 2026",
+    "url": "/story/who-malaria-report-2026-cases-deaths-rise-2026"
+  },
+  {
+    "id": "house-passes-stopgap-senate-blocks-megabill-2026",
+    "title": "House Passes Stopgap Funding 344-74 as Senate Blocks Its Own Megabill in 45-50 Vote",
+    "dek": "The House overwhelmingly approved a bill to keep the government funded through March 19, but the Senate's rival package stalled Wednesday night, leaving lawmakers two days to avoid a shutdown on Friday.",
+    "cat": "Politics",
+    "date": "Dec 10, 2026",
+    "url": "/story/house-passes-stopgap-senate-blocks-megabill-2026"
+  },
+  {
+    "id": "house-passes-stock-trading-ban-296-126-2026",
+    "title": "House Passes Stock-Trading Ban for Top Officials 296-126, Covering the President and Supreme Court",
+    "dek": "The Stop Insider Trading Act would bar members of Congress, the president, the vice president and Supreme Court justices from buying stocks while in office. A stricter rival bill failed the same day.",
+    "cat": "Politics",
+    "date": "Dec 10, 2026",
+    "url": "/story/house-passes-stock-trading-ban-296-126-2026"
+  },
+  {
+    "id": "house-tables-al-green-impeachment-232-149-2026",
+    "title": "House Tables Al Green's Impeachment Resolution 232-149 as Democratic Leaders Vote 'Present'",
+    "dek": "Eighteen Democrats joined Republicans to set aside the Texas Democrat's bid to impeach President Trump over the Iran war, in what is likely his final impeachment attempt before leaving Congress.",
+    "cat": "Politics",
+    "date": "Dec 10, 2026",
+    "url": "/story/house-tables-al-green-impeachment-232-149-2026"
+  },
+  {
+    "id": "education-department-strips-aba-law-school-accreditation-2026",
+    "title": "Education Department Strips the Bar Association of Its 74-Year Role Accrediting Law Schools",
+    "dek": "Citing 26 instances of noncompliance and a slow repeal of diversity requirements, the Trump administration ended the ABA's federal recognition as a law school accreditor, effective immediately. The ABA says it will appeal.",
+    "cat": "Politics",
+    "date": "Dec 10, 2026",
+    "url": "/story/education-department-strips-aba-law-school-accreditation-2026"
+  },
+  {
+    "id": "supreme-court-salazar-paramount-video-privacy-2026",
+    "title": "Supreme Court Unanimously Revives Video Privacy Lawsuit, Saying a Free Newsletter Counts as a Subscription",
+    "dek": "In its first decision of the term, the court ruled 9-0 that a 247Sports newsletter subscriber can sue Paramount under a 1988 privacy law over viewing data shared with Facebook.",
+    "cat": "Politics",
+    "date": "Dec 10, 2026",
+    "url": "/story/supreme-court-salazar-paramount-video-privacy-2026"
+  },
+  {
+    "id": "fed-raises-rates-quarter-point-hawkish-dot-plot-2026",
+    "title": "Fed Raises Rates a Quarter Point and Signals at Least Two More Hikes in 2027",
+    "dek": "The Federal Reserve lifted its benchmark rate to 4.00%-4.25% in a unanimous vote, and its new projections show officials expect borrowing costs to keep climbing next year despite a weakening job market.",
+    "cat": "Business",
+    "date": "Dec 10, 2026",
+    "url": "/story/fed-raises-rates-quarter-point-hawkish-dot-plot-2026"
+  },
+  {
+    "id": "broadcom-ai-chip-sales-surge-245-percent-125-billion-outlook-2026",
+    "title": "Broadcom's AI Chip Sales Surge 245% as It Lifts Its 2027 Outlook to $125 Billion",
+    "dek": "The chipmaker's revenue nearly doubled to $35.44 billion in its fiscal fourth quarter, powered by $22.3 billion in AI chip sales, and it raised its full-year AI forecast by $10 billion.",
+    "cat": "Business",
+    "date": "Dec 10, 2026",
+    "url": "/story/broadcom-ai-chip-sales-surge-245-percent-125-billion-outlook-2026"
+  },
+  {
+    "id": "chewy-shares-surge-28-percent-third-quarter-beat-buyback-2026",
+    "title": "Chewy Shares Surge 28% on a Third-Quarter Beat, a Raised Outlook and a $1.25 Billion Buyback",
+    "dek": "The online pet retailer beat its own guidance on sales and margins, raised its full-year forecast, and added $1.25 billion to its share repurchase program \u2014 sending the stock to its best single-day gain ever.",
+    "cat": "Business",
+    "date": "Dec 10, 2026",
+    "url": "/story/chewy-shares-surge-28-percent-third-quarter-beat-buyback-2026"
+  },
+  {
+    "id": "nu-skin-goes-private-320-million-sandlot-buyout-2026",
+    "title": "Nu Skin Agrees to Go Private in a $320 Million Buyout Led by Sandlot Partners",
+    "dek": "The Provo direct-selling company will be taken private at $5.30 a share, a 46.8% premium to Tuesday's close, after a year of falling sales and a stock that hit a 52-week low.",
+    "cat": "Business",
+    "date": "Dec 10, 2026",
+    "url": "/story/nu-skin-goes-private-320-million-sandlot-buyout-2026"
+  },
+  {
+    "id": "adobe-stock-tumbles-weak-2027-outlook-ai-fears-2026",
+    "title": "Adobe Stock Tumbles as a Weak 2027 Outlook Fuels Fears That AI Is Eating Photoshop",
+    "dek": "Adobe beat fourth-quarter estimates, but its fiscal 2027 revenue forecast fell more than $1 billion short of Wall Street's expectations, and the stock has now lost over 40% this year.",
+    "cat": "Business",
+    "date": "Dec 10, 2026",
+    "url": "/story/adobe-stock-tumbles-weak-2027-outlook-ai-fears-2026"
+  },
+  {
+    "id": "google-gemini-minis-ai-coworkers-workspace-2026",
+    "title": "Google Gives Its Gemini AI Agent 'Minis' \u2014 Little Coworkers With Their Own Email Addresses",
+    "dek": "Google is rolling out its Gemini agent to businesses worldwide, with new sub-agents called minis that can run repeatable jobs on their own \u2014 and team minis even get a company email account and a seat in team chats.",
+    "cat": "Technology",
+    "date": "Dec 10, 2026",
+    "url": "/story/google-gemini-minis-ai-coworkers-workspace-2026"
+  },
+  {
+    "id": "hawley-ai-data-center-moratorium-bill-2026",
+    "title": "Hawley Introduces One-Year Moratorium on AI Data Center Construction",
+    "dek": "Senator Josh Hawley became the first Republican in the Senate to call for a pause on building AI data centers, with a bill that would freeze construction for a year unless developers guarantee households will not face higher utility bills.",
+    "cat": "Technology",
+    "date": "Dec 10, 2026",
+    "url": "/story/hawley-ai-data-center-moratorium-bill-2026"
+  },
+  {
+    "id": "spotify-cuts-400-jobs-restructuring-2026",
+    "title": "Spotify Cuts 400 Jobs in Broad Restructuring as It Braces for AI-Driven Shift",
+    "dek": "Spotify is laying off about 5% of its workforce and overhauling its leadership, closing its Netherlands office and concentrating staff in six hub cities \u2014 even as its subscriber numbers keep growing.",
+    "cat": "Technology",
+    "date": "Dec 10, 2026",
+    "url": "/story/spotify-cuts-400-jobs-restructuring-2026"
+  },
+  {
+    "id": "nvidia-huang-salary-one-dollar-delayed-filing-2026",
+    "title": "Nvidia Cuts Jensen Huang's Pay to $1 and Finally Files Its Delayed Quarterly Report",
+    "dek": "In SEC filings on Wednesday, Nvidia slashed its reinstated chief executive's salary to $1 through fiscal 2028, disclosed that he forfeited about $189 million in equity when he resigned, and filed the delayed quarterly report that had put it on the brink of noncompliance.",
+    "cat": "Technology",
+    "date": "Dec 10, 2026",
+    "url": "/story/nvidia-huang-salary-one-dollar-delayed-filing-2026"
+  },
+  {
+    "id": "semianalysis-cuts-2028-ai-compute-forecast-openai-2026",
+    "title": "SemiAnalysis Slashes 2028 AI Compute Forecast by 12.5 GW as OpenAI's Finances Darken",
+    "dek": "The research firm cut its outlook for new AI computing deployed in 2028 from 50.5 to 38 gigawatts, warning OpenAI faces a rising risk of running out of money.",
+    "cat": "Technology",
+    "date": "Dec 10, 2026",
+    "url": "/story/semianalysis-cuts-2028-ai-compute-forecast-openai-2026"
+  },
+  {
+    "id": "essence-festival-moves-atlanta-2027",
+    "title": "Essence Festival Is Moving to Atlanta for 2027 After Nearly 30 Years in New Orleans",
+    "dek": "The Essence Festival of Culture will spend Fourth of July weekend in Atlanta next summer under a multi-year deal, ending a run in New Orleans that began in 1995 \u2014 one day after the city unveiled its own replacement festival.",
+    "cat": "Entertainment",
+    "date": "Dec 10, 2026",
+    "url": "/story/essence-festival-moves-atlanta-2027"
+  },
+  {
+    "id": "dunesday-avengers-doomsday-dune-part-three-record-weekend-2026",
+    "title": "'Dunesday' Could Shatter Hollywood's Single-Weekend Box Office Record",
+    "dek": "Avengers: Doomsday and Dune: Part Three open on the same day, December 18, and analysts say combined ticket sales could pass the $437.4 million record set in July.",
+    "cat": "Entertainment",
+    "date": "Dec 10, 2026",
+    "url": "/story/dunesday-avengers-doomsday-dune-part-three-record-weekend-2026"
+  },
+  {
+    "id": "james-gunn-dc-studios-derailed-matt-reeves-batman-plans-2026",
+    "title": "Gunn's DC Studios 'Derailed' Matt Reeves' Batman Plans, Report Says",
+    "dek": "A new report says James Gunn and Peter Safran's DC tenure blocked Matt Reeves from expanding his Batman universe \u2014 and that Reeves has now returned to Warner Bros. with a new three-year deal.",
+    "cat": "Entertainment",
+    "date": "Dec 10, 2026",
+    "url": "/story/james-gunn-dc-studios-derailed-matt-reeves-batman-plans-2026"
+  },
+  {
+    "id": "robert-pattinson-james-bond-beyond-my-imagination-dune-premiere-2026",
+    "title": "Robert Pattinson Says Playing Bond Is 'Beyond My Imagination'",
+    "dek": "At the London premiere of Dune: Part Three, the newly announced 007 said he learned of the casting about 20 minutes before the rest of the world \u2014 and joked about the memes saying he is taking every role in Hollywood.",
+    "cat": "Entertainment",
+    "date": "Dec 10, 2026",
+    "url": "/story/robert-pattinson-james-bond-beyond-my-imagination-dune-premiere-2026"
+  },
+  {
+    "id": "eetha-beats-maatrubhumi-box-office-day-six-2026",
+    "title": "Shraddha Kapoor's 'Eetha' Pulls Away From Salman Khan's 'Maatrubhumi' at the Indian Box Office",
+    "dek": "Six days after both films opened on December 4, Eetha has collected \u20b948 crore net in India to Maatrubhumi's \u20b928.25 crore \u2014 and the gap is widening.",
+    "cat": "Entertainment",
+    "date": "Dec 10, 2026",
+    "url": "/story/eetha-beats-maatrubhumi-box-office-day-six-2026"
+  },
+  {
+    "id": "real-madrid-beat-arsenal-4-2-porto-stun-liverpool-2026",
+    "title": "Mbapp\u00e9 Double Powers Real Madrid Past Arsenal 4-2 as Porto Stun Liverpool at Anfield",
+    "dek": "Real Madrid stayed perfect in the Champions League with a wild 4-2 win at Arsenal, while Porto came from behind to beat Liverpool 2-1 and Borussia Dortmund struck late to sink Inter on a nine-game Wednesday night.",
+    "cat": "Sports",
+    "date": "Dec 10, 2026",
+    "url": "/story/real-madrid-beat-arsenal-4-2-porto-stun-liverpool-2026"
+  },
+  {
+    "id": "bochy-baker-elected-baseball-hall-of-fame-2026",
+    "title": "Bochy and Baker Elected to Baseball Hall of Fame in Unanimous Votes",
+    "dek": "Bruce Bochy and Dusty Baker, two of the eight winningest managers in baseball history, were elected to the Hall of Fame on Sunday by the Contemporary Baseball Era Committee, each named on all 16 ballots.",
+    "cat": "Sports",
+    "date": "Dec 10, 2026",
+    "url": "/story/bochy-baker-elected-baseball-hall-of-fame-2026"
+  },
+  {
+    "id": "nhl-roundup-december-9-devils-hischier-oettinger-2026",
+    "title": "Hischier's Hat Trick Powers Devils to Ninth Straight Win as Oettinger Posts NHL-Best Sixth Shutout",
+    "dek": "Nico Hischier scored three goals in New Jersey's 7-1 rout of Detroit, Jake Oettinger blanked Toronto 3-0 for his sixth shutout of the season, and the Kings beat the Sharks 6-3 on a three-game Wednesday night in the NHL.",
+    "cat": "Sports",
+    "date": "Dec 10, 2026",
+    "url": "/story/nhl-roundup-december-9-devils-hischier-oettinger-2026"
+  },
+  {
+    "id": "jalen-brunson-time-athlete-of-the-year-2026",
+    "title": "Jalen Brunson Named TIME's 2026 Athlete of the Year After Ending the Knicks' 53-Year Title Drought",
+    "dek": "Six months after scoring 45 points in the championship clincher against San Antonio, the Knicks captain is TIME's 2026 Athlete of the Year \u2014 the first NBA player to receive the honor since LeBron James in 2020.",
+    "cat": "Sports",
+    "date": "Dec 10, 2026",
+    "url": "/story/jalen-brunson-time-athlete-of-the-year-2026"
+  },
+  {
+    "id": "tyreek-hill-suspended-rest-of-2026-season-2026",
+    "title": "NFL Suspends Tyreek Hill for the Rest of the 2026 Season Over Personal Conduct Violation",
+    "dek": "The free agent wide receiver, found liable for two counts of battery in a Miami civil trial in October, cannot play in the regular season or playoffs \u2014 though he may still sign with a team and return in 2027.",
+    "cat": "Sports",
+    "date": "Dec 10, 2026",
+    "url": "/story/tyreek-hill-suspended-rest-of-2026-season-2026"
+  },
+  {
     "id": "ocasio-cortez-senate-run-2028-schumer-2026",
     "title": "Ocasio-Cortez Announces 2028 Senate Run to Replace Schumer, Passing on a Presidential Bid",
     "dek": "Rep. Alexandria Ocasio-Cortez said Tuesday she will run for the U.S. Senate in 2028, seeking the seat of retiring Democratic leader Chuck Schumer and taking the progressive movement's most prominent voice out of the presidential race.",

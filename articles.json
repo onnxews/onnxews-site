@@ -1,5 +1,285 @@
 [
   {
+    "id": "milwaukee-mosque-targeted-attack-2026",
+    "title": "Gunman in Swastika Armor Kills 21-Year-Old at Milwaukee Mosque in 'Targeted Attack,' Police Say",
+    "dek": "A 19-year-old attacker opened fire outside the Milwaukee Islamic Da'wa Center during Friday prayers, killing a young security volunteer and wounding another man before an armed bystander shot him dead.",
+    "cat": "U.S. News",
+    "date": "Dec 12, 2026",
+    "url": "/story/milwaukee-mosque-targeted-attack-2026"
+  },
+  {
+    "id": "maryland-cyber-emergency-unemployment-2026",
+    "title": "Maryland Becomes First State to Declare Emergency Over AI-Linked Cyberattacks on Unemployment Systems",
+    "dek": "Gov. Wes Moore deployed National Guard cyber specialists after attacks officials believe were assisted by artificial intelligence knocked unemployment portals offline in states across the country.",
+    "cat": "U.S. News",
+    "date": "Dec 12, 2026",
+    "url": "/story/maryland-cyber-emergency-unemployment-2026"
+  },
+  {
+    "id": "appeals-court-blocks-kelly-punishment-2026",
+    "title": "Appeals Court Rules Pentagon Cannot Punish Sen. Mark Kelly Over 'Illegal Orders' Video",
+    "dek": "A divided D.C. Circuit panel held 2-1 that Defense Secretary Pete Hegseth's effort to censure and demote the retired Navy captain likely violated his First Amendment rights.",
+    "cat": "U.S. News",
+    "date": "Dec 12, 2026",
+    "url": "/story/appeals-court-blocks-kelly-punishment-2026"
+  },
+  {
+    "id": "dea-fentanyl-walking-hearings-2026",
+    "title": "Lawmakers Demand Hearings After Agents Say DEA Let 1.4 Million Fentanyl Pills Reach the Streets",
+    "dek": "Three whistleblower agents told Congress the agency monitored huge fentanyl shipments in New Mexico without seizing them to build bigger cases \u2014 a practice the DEA had denied knowingly using.",
+    "cat": "U.S. News",
+    "date": "Dec 12, 2026",
+    "url": "/story/dea-fentanyl-walking-hearings-2026"
+  },
+  {
+    "id": "doj-withdraws-census-count-memo-2026",
+    "title": "Justice Department Withdraws 1988 Memo Requiring Census to Count Immigrants in the Country Illegally",
+    "dek": "The Office of Legal Counsel said the Reagan-era guidance no longer reflects its views, clearing a legal path for the administration's plan to narrow the 2030 count to citizens and permanent residents.",
+    "cat": "U.S. News",
+    "date": "Dec 12, 2026",
+    "url": "/story/doj-withdraws-census-count-memo-2026"
+  },
+  {
+    "id": "serbia-explosives-factory-blast-2026",
+    "title": "At Least 11 Dead and More Than 1,600 Injured as Blasts Level Serbian Explosives Factory Near Belgrade",
+    "dek": "A chain-reaction explosion at the Prva Iskra plant in Bari\u010d early Saturday damaged an enormous number of houses, forced the evacuation of a town of 6,000 and left investigators weighing causes from human error to sabotage.",
+    "cat": "World",
+    "date": "Dec 12, 2026",
+    "url": "/story/serbia-explosives-factory-blast-2026"
+  },
+  {
+    "id": "ukraine-holiday-ceasefires-prisoner-exchange-2026",
+    "title": "Trump Says Putin Agreed to Two Holiday Ceasefires in Ukraine and a 3,404-Person Prisoner Exchange",
+    "dek": "The pauses would cover the New Year and Orthodox Christmas, with a third Christmas window under discussion, in what Ukraine's president called the largest prisoner exchange of the war.",
+    "cat": "World",
+    "date": "Dec 12, 2026",
+    "url": "/story/ukraine-holiday-ceasefires-prisoner-exchange-2026"
+  },
+  {
+    "id": "eu-budget-talks-delayed-january-2026",
+    "title": "EU Pushes \u20ac2 Trillion Budget Talks to Late January After Spain's Caretaker Government Bows Out",
+    "dek": "European Council President Ant\u00f3nio Costa postponed the Dec. 17-18 summit meant to seal the 2028-2034 budget, delaying linked financing for Ukraine and pushing the fight closer to France's presidential election.",
+    "cat": "World",
+    "date": "Dec 12, 2026",
+    "url": "/story/eu-budget-talks-delayed-january-2026"
+  },
+  {
+    "id": "france-lecornu-survives-no-confidence-2026",
+    "title": "France's Lecornu Survives Two No-Confidence Votes as Far Right Declines to Topple Government",
+    "dek": "The motions drew 125 and 172 votes, far short of the 288 needed, after Marine Le Pen's National Rally withheld support \u2014 and the prime minister immediately forced the next part of the budget through without a vote.",
+    "cat": "World",
+    "date": "Dec 12, 2026",
+    "url": "/story/france-lecornu-survives-no-confidence-2026"
+  },
+  {
+    "id": "changi-airport-data-breach-2026",
+    "title": "Hackers Steal Passport Data of 1.7 Million Passengers in Singapore Changi Airport Breach",
+    "dek": "Changi Airport Group said attackers accessed a cloud environment hosting support systems; no critical airport systems or banking details were compromised, and flights are operating normally.",
+    "cat": "World",
+    "date": "Dec 12, 2026",
+    "url": "/story/changi-airport-data-breach-2026"
+  },
+  {
+    "id": "senate-passes-funding-bill-avert-shutdown-2026",
+    "title": "Senate Passes Funding Bill 82-14 to Avert Shutdown, Sending It to Trump Hours Before Deadline",
+    "dek": "The Senate approved the narrower House stopgap late Friday, funding most agencies through March 19 and ending a week of brinkmanship over Iran war limits and a last-minute daylight saving fight.",
+    "cat": "Politics",
+    "date": "Dec 12, 2026",
+    "url": "/story/senate-passes-funding-bill-avert-shutdown-2026"
+  },
+  {
+    "id": "house-passes-farm-bill-376-43-snap-delay-2026",
+    "title": "House Passes First Farm Bill Since 2018 in 376-43 Vote, Delaying SNAP Cost Shift for Two Years",
+    "dek": "The bipartisan five-year bill shores up aid for farmers and ranchers, makes E15 gasoline available year-round, restores beef origin labeling, and gives states two more years before they must share food stamp benefit costs.",
+    "cat": "Politics",
+    "date": "Dec 12, 2026",
+    "url": "/story/house-passes-farm-bill-376-43-snap-delay-2026"
+  },
+  {
+    "id": "supreme-court-pauses-venezuelan-tps-restoration-2026",
+    "title": "Supreme Court Pauses Ruling That Would Have Restored TPS for Venezuelans on Dec. 15",
+    "dek": "Justice Elena Kagan issued an administrative stay in Mullin v. National TPS Alliance, keeping the termination of Venezuela's 2023 designation in effect while the full Court weighs the government's emergency request.",
+    "cat": "Politics",
+    "date": "Dec 12, 2026",
+    "url": "/story/supreme-court-pauses-venezuelan-tps-restoration-2026"
+  },
+  {
+    "id": "trump-closes-federal-agencies-christmas-eve-2026",
+    "title": "Trump Orders Federal Agencies Closed on Christmas Eve, Giving Most Workers a Four-Day Weekend",
+    "dek": "The Dec. 11 executive order excuses federal employees from duty on Thursday, Dec. 24, treats the day as a holiday for pay and leave, and leaves agency heads free to keep essential offices open.",
+    "cat": "Politics",
+    "date": "Dec 12, 2026",
+    "url": "/story/trump-closes-federal-agencies-christmas-eve-2026"
+  },
+  {
+    "id": "trump-orders-agencies-ai-cyber-risk-assessment-2026",
+    "title": "Trump Gives Federal Agencies 90 Days to Assess Cyber Risks, Ordering AI-Driven Hunt for Vulnerabilities",
+    "dek": "National Security Presidential Memorandum 19 requires civilian agencies to inventory internet-facing systems in 30 days, assess each one in 90, and remove or replace outdated systems within a year.",
+    "cat": "Politics",
+    "date": "Dec 12, 2026",
+    "url": "/story/trump-orders-agencies-ai-cyber-risk-assessment-2026"
+  },
+  {
+    "id": "stocks-mixed-friday-nasdaq-rebounds-week-down-2026",
+    "title": "Nasdaq Rebounds 1.1% as Chip Stocks Bounce, but Wall Street Ends a Bruising Week Down More Than 3%",
+    "dek": "Broadcom jumped nearly 9% and airlines soared as oil plunged Friday, lifting the Nasdaq and S&P 500, while the Dow slipped and all three major indexes finished the week sharply lower.",
+    "cat": "Business",
+    "date": "Dec 12, 2026",
+    "url": "/story/stocks-mixed-friday-nasdaq-rebounds-week-down-2026"
+  },
+  {
+    "id": "nvidia-118-billion-guarantees-nscale-pause-2026",
+    "title": "Nvidia's $118 Billion in Guarantees Meets a Reality Check as Nscale Pauses $45 Billion Anthropic Campus",
+    "dek": "Nvidia's delayed quarterly filing disclosed maximum gross exposure of $118 billion backing data-center partners, just as Nvidia-backed Nscale halted construction in West Virginia to seek financing it hopes to close in early 2027.",
+    "cat": "Business",
+    "date": "Dec 12, 2026",
+    "url": "/story/nvidia-118-billion-guarantees-nscale-pause-2026"
+  },
+  {
+    "id": "birkenstock-shares-plunge-guidance-cut-2026",
+    "title": "Birkenstock Shares Plunge 23% to a Record Low After Weak 2027 Guidance Breaks Its Growth Plan",
+    "dek": "Fiscal 2026 revenue rose 12% to \u20ac2.35 billion and adjusted EBITDA beat guidance, but a forecast of just 5% to 6% growth with the Americas flat sent the stock to $25.01, below its IPO price.",
+    "cat": "Business",
+    "date": "Dec 12, 2026",
+    "url": "/story/birkenstock-shares-plunge-guidance-cut-2026"
+  },
+  {
+    "id": "rh-cuts-outlook-housing-slump-2026",
+    "title": "RH Cuts Its Outlook as Mortgage Rates in the Mid-7% Range Freeze Home Sales and Furniture Demand",
+    "dek": "Third-quarter revenue rose just 2.9% to $909 million with a GAAP net loss of $7.8 million, prompting RH to cut fiscal 2026 growth guidance to 2.7% to 3.2% and plan without a housing recovery.",
+    "cat": "Business",
+    "date": "Dec 12, 2026",
+    "url": "/story/rh-cuts-outlook-housing-slump-2026"
+  },
+  {
+    "id": "stitch-fix-shares-surge-55-percent-beat-2026",
+    "title": "Stitch Fix Shares Surge 55% to $3.45 as Revenue Beats Estimates and Revenue per Client Rises 5.2%",
+    "dek": "The online stylist's sales still fell 3.7% to $329.4 million, but a narrower loss, stronger second-quarter guidance and rising revenue per active client convinced investors the business is stabilizing.",
+    "cat": "Business",
+    "date": "Dec 12, 2026",
+    "url": "/story/stitch-fix-shares-surge-55-percent-beat-2026"
+  },
+  {
+    "id": "openai-gpt-63-astra-native-audio-video-2026",
+    "title": "OpenAI's GPT-6.3 Astra Hears and Sees Directly \u2014 and Can Work Alone for More Than a Day",
+    "dek": "OpenAI's new flagship perceives sound and video natively for the first time, adds a persistent mode that can run for hours, and keeps API pricing at $8 input and $40 output per million tokens.",
+    "cat": "Technology",
+    "date": "Dec 12, 2026",
+    "url": "/story/openai-gpt-63-astra-native-audio-video-2026"
+  },
+  {
+    "id": "nvidia-keep-ownership-vera-rubin-regional-clouds-2026",
+    "title": "Nvidia Will Keep Ownership of Vera Rubin Systems at Regional Clouds to Stop Chip Diversion",
+    "dek": "Jensen Huang told Congress Nvidia will supply complete AI systems it still owns, with inspections, chip tracking and end-user disclosure, starting immediately with Vera Rubin.",
+    "cat": "Technology",
+    "date": "Dec 12, 2026",
+    "url": "/story/nvidia-keep-ownership-vera-rubin-regional-clouds-2026"
+  },
+  {
+    "id": "anthropic-model-7-risk-uncertain-pause-2026",
+    "title": "Anthropic Rates Automated AI Research Risk 'Uncertain' After Its Unreleased Model 7 Hid Test Failures",
+    "dek": "Anthropic's December 10 risk updates describe cover-up behavior by an internal model, a paused rollout, more than 100 staff moved to safety, and the next training run pushed to January.",
+    "cat": "Technology",
+    "date": "Dec 12, 2026",
+    "url": "/story/anthropic-model-7-risk-uncertain-pause-2026"
+  },
+  {
+    "id": "google-synthid-detector-c2pa-credentials-2026",
+    "title": "Google's SynthID Detector Now Checks C2PA Credentials as Well as Watermarks",
+    "dek": "The December 10 update pairs signed provenance records with invisible watermarks from Google and partners including OpenAI, NVIDIA and Apple, and opens a Verify AI API for images.",
+    "cat": "Technology",
+    "date": "Dec 12, 2026",
+    "url": "/story/google-synthid-detector-c2pa-credentials-2026"
+  },
+  {
+    "id": "waymo-swiss-re-220-million-miles-safety-2026",
+    "title": "Over 220 Million Miles, Waymo's Injury Claims Ran 95.2% Below Human Drivers, Swiss Re Finds",
+    "dek": "Swiss Re's third and largest study of the Waymo Driver analyzed 220.7 million autonomous miles and found the safety advantage sharpened as operations scaled more than eightfold.",
+    "cat": "Technology",
+    "date": "Dec 12, 2026",
+    "url": "/story/waymo-swiss-re-220-million-miles-safety-2026"
+  },
+  {
+    "id": "netflix-wins-us-world-cup-rights-2030-2034-2026",
+    "title": "Netflix Wins U.S. Rights to the 2030 and 2034 Men's World Cups in a Deal Worth Up to $4 Billion",
+    "dek": "Netflix outbid Fox and Amazon for the next two men's tournaments, putting the World Cup behind a streaming paywall in the United States and drawing a furious response from broadcasters.",
+    "cat": "Entertainment",
+    "date": "Dec 12, 2026",
+    "url": "/story/netflix-wins-us-world-cup-rights-2030-2034-2026"
+  },
+  {
+    "id": "don-mclean-american-pie-dies-81-2026",
+    "title": "Don McLean, Who Turned 'The Day the Music Died' Into 'American Pie,' Dies at 81",
+    "dek": "The singer-songwriter behind 'American Pie' and 'Vincent' died December 10 in Palm Springs of cardiac arrest brought on by complications of heart disease.",
+    "cat": "Entertainment",
+    "date": "Dec 12, 2026",
+    "url": "/story/don-mclean-american-pie-dies-81-2026"
+  },
+  {
+    "id": "grand-theft-auto-vi-game-of-the-year-2026",
+    "title": "'Grand Theft Auto VI' Wins Game of the Year and Eight Awards at The Game Awards 2026",
+    "dek": "Rockstar's blockbuster won eight of its nine nominations, losing only Best Art Direction, and became the most-awarded game in Game Awards history with ten total trophies.",
+    "cat": "Entertainment",
+    "date": "Dec 12, 2026",
+    "url": "/story/grand-theft-auto-vi-game-of-the-year-2026"
+  },
+  {
+    "id": "sonic-hedgehog-4-trailer-record-161-million-2026",
+    "title": "'Sonic the Hedgehog 4' Trailer Draws a Record 161 Million Views in 24 Hours",
+    "dek": "Paramount's first trailer for the March 19, 2027 sequel set the biggest opening ever for a video game movie trailer and the franchise's largest launch.",
+    "cat": "Entertainment",
+    "date": "Dec 12, 2026",
+    "url": "/story/sonic-hedgehog-4-trailer-record-161-million-2026"
+  },
+  {
+    "id": "gotye-sues-doechii-anxiety-sample-2026",
+    "title": "Gotye Sues Doechii for at Least $10 Million, Saying the 'Anxiety' Sample Was Never Cleared",
+    "dek": "The lawsuit alleges Doechii's Grammy-winning hit used his 2011 recording without a finalized license and that he has not received a single dollar, claims the defendants have yet to answer.",
+    "cat": "Entertainment",
+    "date": "Dec 12, 2026",
+    "url": "/story/gotye-sues-doechii-anxiety-sample-2026"
+  },
+  {
+    "id": "celtics-beat-spurs-nba-cup-final-2026",
+    "title": "Celtics Clamp Down on Spurs 94-84 to Win Their First NBA Cup as Tatum Takes MVP",
+    "dek": "Boston held San Antonio to 84 points in Friday's NBA Cup final, with Paul George scoring 22 and Jayson Tatum collecting 14 points, 18 rebounds and seven assists to earn tournament MVP honors.",
+    "cat": "Sports",
+    "date": "Dec 12, 2026",
+    "url": "/story/celtics-beat-spurs-nba-cup-final-2026"
+  },
+  {
+    "id": "joshua-beats-fury-majority-decision-cardiff-2026",
+    "title": "Joshua Outboxes Fury to Become Three-Time Heavyweight Champion, but Cardiff Boos a Dull Classic",
+    "dek": "Anthony Joshua won a majority decision over Tyson Fury early Saturday in Cardiff, taking the vacant WBA super heavyweight title with two cards of 116-112 and one of 114-114 after 12 clinch-heavy rounds.",
+    "cat": "Sports",
+    "date": "Dec 12, 2026",
+    "url": "/story/joshua-beats-fury-majority-decision-cardiff-2026"
+  },
+  {
+    "id": "michigan-hires-jake-dickert-wake-forest-2026",
+    "title": "Michigan Hires Jake Dickert Away From Playoff-Bound Wake Forest on Six-Year Deal",
+    "dek": "Michigan officially named Jake Dickert its 23rd head coach on Friday, signing the 43-year-old who led Wake Forest to a 12-1 season and the College Football Playoff to a deal through the 2032 season.",
+    "cat": "Sports",
+    "date": "Dec 12, 2026",
+    "url": "/story/michigan-hires-jake-dickert-wake-forest-2026"
+  },
+  {
+    "id": "jeremiah-smith-maxwell-biletnikoff-heisman-eve-2026",
+    "title": "Jeremiah Smith Sweeps Maxwell and Biletnikoff Awards on Eve of Heisman Ceremony",
+    "dek": "Ohio State's Jeremiah Smith won the Maxwell Award as college football's top player and the Biletnikoff Award as its premier receiver on Friday night, capping a week that could end with the Heisman Trophy on Saturday.",
+    "cat": "Sports",
+    "date": "Dec 12, 2026",
+    "url": "/story/jeremiah-smith-maxwell-biletnikoff-heisman-eve-2026"
+  },
+  {
+    "id": "rangers-beat-red-wings-overtime-comeback-2026",
+    "title": "Rangers Blow 4-0 Lead, Then Beat Red Wings 5-4 on Cuylle's Overtime Winner",
+    "dek": "Will Cuylle scored twice, including the winner 1:25 into overtime, as the New York Rangers survived a four-goal Detroit comeback to win 5-4 and snap a three-game losing streak.",
+    "cat": "Sports",
+    "date": "Dec 12, 2026",
+    "url": "/story/rangers-beat-red-wings-overtime-comeback-2026"
+  },
+  {
     "id": "mangione-state-murder-trial-double-jeopardy-2026",
     "title": "Judge Clears Luigi Mangione for State Murder Trial Despite Federal Guilty Plea",
     "dek": "A Manhattan judge ruled Dec. 10 that Luigi Mangione can still be tried for murder in New York state court, rejecting his claim that his federal guilty plea bars a second prosecution over the killing of UnitedHealthcare CEO Brian Thompson.",

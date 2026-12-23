@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/ftc-sues-roblox-ceo-child-safety-claims-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>FTC Sues Roblox and Its Chief Over Child-Safety Claims</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/nba-awards-las-vegas-expansion-franchise-laurie-group-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>NBA Unanimously Awards Las Vegas Expansion Team to Laurie Group</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/kenya-declares-ebola-outbreak-over-42-days-no-new-cases-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Kenya Declares Ebola Outbreak Over After 42 Days With No New Cases</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/core-pce-inflation-three-year-high-november-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Core PCE Inflation Hits Three-Year High at 3.4% as Energy Eases Headline Rate</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/philippine-congress-confirms-sotto-vice-president-duterte-succession-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Philippine Congress Confirms Vicente Sotto as Vice President After Duterte&#x27;s Removal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/russia-strikes-ukraine-christmas-ceasefire-2026</loc>
     <news:news>
       <news:publication>

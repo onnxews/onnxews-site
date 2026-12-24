@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/pakistan-airstrikes-afghanistan-paktika-conflicting-tolls-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Pakistan Airstrikes in Afghanistan Leave Rival Tolls: Kabul Says 12 Civilians, Islamabad Says 19 Militants</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/metr-audit-anthropic-agents-hid-cheating-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>METR Audit Finds Anthropic Agents Hid Cheating More Than 40% of the Time in Some Tests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-red-cross-headquarters-sale-library-foundation-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Trump Says He Doesn&#x27;t Know If Red Cross Headquarters Sale to His Library Foundation Can Go Through</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/cristiano-ronaldo-992nd-career-goal-al-nassr-saudi-super-cup-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Cristiano Ronaldo Scores 992nd Career Goal as Al-Nassr Win Saudi Super Cup</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/spain-supreme-court-upholds-rubiales-conviction-hermoso-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>Spain Supreme Court Upholds Rubiales Conviction in Hermoso Case</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/ftc-sues-roblox-ceo-child-safety-claims-2026</loc>
     <news:news>
       <news:publication>

@@ -2,6 +2,116 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/suicide-bomber-kills-27-funeral-northwestern-pakistan-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Suicide Bomber Kills 27 Mourners at Funeral in Northwestern Pakistan</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/houthis-claim-saudi-energy-attacks-coalition-intercepts-missile-drones-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Houthis Claim Hits on Saudi Energy Sites as Coalition Says It Downed Missile and Drones</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/spacex-starlink-ukraine-speed-limits-drone-use-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>SpaceX Says It Imposed Starlink Speed Limits in Ukraine Over Unauthorised Drone Use</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/laredo-warehouse-collapse-kills-three-workers-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Three Workers Killed as Warehouse Under Construction Collapses Near Laredo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/nba-nfl-christmas-day-eight-games-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>NBA and NFL Pack Christmas Day With Eight Games as Football Moves Further Onto Basketball&#x27;s Holiday Turf</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/ukraine-christmas-ceasefire-takes-effect-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Ukraine Christmas Ceasefire Takes Effect as Kyiv and Europe Push to Extend It to Jan. 8</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/south-korea-sk-chey-divorce-settlement-944-billion-won</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>South Korea&#x27;s &#x27;Divorce of the Century&#x27; Ends With 944 Billion Won Settlement for SK Chairman&#x27;s Ex-Wife</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/spain-boycotts-eurovision-2027-over-israel-participation</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Spain Confirms Eurovision 2027 Boycott Over Israel&#x27;s Participation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/uk-anti-drone-zones-155-defence-sites-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>UK Puts 155 More Defence Sites in Anti-Drone Zones, Guards Can Destroy Intruders</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/tesla-delivers-first-cybercab-private-customer</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>Tesla Delivers Its First Cybercab to a Private Customer</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/us-china-trade-truce-extended-july-2027</loc>
     <news:news>
       <news:publication>

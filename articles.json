@@ -1,5 +1,85 @@
 [
   {
+    "id": "suicide-bomber-kills-27-funeral-northwestern-pakistan-2026",
+    "title": "Suicide Bomber Kills 27 Mourners at Funeral in Northwestern Pakistan",
+    "dek": "A suicide bomber detonated an explosive vest among funeral mourners in Qambar Khel, Khyber Pakhtunkhwa, killing at least 27 people as police blamed the Pakistani Taliban and the group denied involvement.",
+    "cat": "World",
+    "date": "Dec 24, 2026",
+    "url": "/story/suicide-bomber-kills-27-funeral-northwestern-pakistan-2026"
+  },
+  {
+    "id": "houthis-claim-saudi-energy-attacks-coalition-intercepts-missile-drones-2026",
+    "title": "Houthis Claim Hits on Saudi Energy Sites as Coalition Says It Downed Missile and Drones",
+    "dek": "Yemen's Houthis claimed attacks on a Riyadh power station and refinery and the Yanbu refinery on Dec. 24, while the Saudi-led coalition said it intercepted a ballistic missile and four drones, with no independent confirmation of damage at the named sites.",
+    "cat": "World",
+    "date": "Dec 24, 2026",
+    "url": "/story/houthis-claim-saudi-energy-attacks-coalition-intercepts-missile-drones-2026"
+  },
+  {
+    "id": "spacex-starlink-ukraine-speed-limits-drone-use-2026",
+    "title": "SpaceX Says It Imposed Starlink Speed Limits in Ukraine Over Unauthorised Drone Use",
+    "dek": "The company says aerial use was never bought under its Air Force contract, while Ukraine says low-speed aerial platforms were incorporated into the deal and that it was never warned of misuse.",
+    "cat": "Technology",
+    "date": "Dec 24, 2026",
+    "url": "/story/spacex-starlink-ukraine-speed-limits-drone-use-2026"
+  },
+  {
+    "id": "laredo-warehouse-collapse-kills-three-workers-2026",
+    "title": "Three Workers Killed as Warehouse Under Construction Collapses Near Laredo",
+    "dek": "Authorities identified Jose Octavio Guerra, Florencio Andrade Marquez and Aldair Galeana Vazquez as the workers killed Wednesday, while three injured people remained hospitalized and the cause stayed under investigation.",
+    "cat": "U.S. News",
+    "date": "Dec 24, 2026",
+    "url": "/story/laredo-warehouse-collapse-kills-three-workers-2026"
+  },
+  {
+    "id": "nba-nfl-christmas-day-eight-games-2026",
+    "title": "NBA and NFL Pack Christmas Day With Eight Games as Football Moves Further Onto Basketball's Holiday Turf",
+    "dek": "Five NBA games led by a Spurs-Knicks Finals rematch and LeBron James's return to Los Angeles as a 76er share Christmas Day with three NFL playoff rematches, including Bears-Packers and Bills-Broncos on Netflix.",
+    "cat": "Sports",
+    "date": "Dec 24, 2026",
+    "url": "/story/nba-nfl-christmas-day-eight-games-2026"
+  },
+  {
+    "id": "ukraine-christmas-ceasefire-takes-effect-2026",
+    "title": "Ukraine Christmas Ceasefire Takes Effect as Kyiv and Europe Push to Extend It to Jan. 8",
+    "dek": "The U.S.-brokered holiday truce was broadly holding on Christmas Eve despite mutual accusations of frontline violations, while Ukraine and European leaders pressed for one continuous pause through Orthodox Christmas.",
+    "cat": "World",
+    "date": "Dec 24, 2026",
+    "url": "/story/ukraine-christmas-ceasefire-takes-effect-2026"
+  },
+  {
+    "id": "south-korea-sk-chey-divorce-settlement-944-billion-won",
+    "title": "South Korea's 'Divorce of the Century' Ends With 944 Billion Won Settlement for SK Chairman's Ex-Wife",
+    "dek": "The Supreme Court upheld a July ruling ordering SK Group Chairman Chey Tae-won to pay Roh Soh-yeong in cash while keeping his SK Inc shares.",
+    "cat": "Business",
+    "date": "Dec 24, 2026",
+    "url": "/story/south-korea-sk-chey-divorce-settlement-944-billion-won"
+  },
+  {
+    "id": "spain-boycotts-eurovision-2027-over-israel-participation",
+    "title": "Spain Confirms Eurovision 2027 Boycott Over Israel's Participation",
+    "dek": "Spanish broadcaster RTVE voted to stay out for a second consecutive year, saying EBU reforms did not address its central concerns over Gaza and Israel's broadcaster Kan.",
+    "cat": "Entertainment",
+    "date": "Dec 24, 2026",
+    "url": "/story/spain-boycotts-eurovision-2027-over-israel-participation"
+  },
+  {
+    "id": "uk-anti-drone-zones-155-defence-sites-2026",
+    "title": "UK Puts 155 More Defence Sites in Anti-Drone Zones, Guards Can Destroy Intruders",
+    "dek": "Restricted airspace took effect on Christmas Eve over 155 more Ministry of Defence and industry sites, and personnel guarding them may now act at once against unauthorised drones without first requesting police support.",
+    "cat": "World",
+    "date": "Dec 24, 2026",
+    "url": "/story/uk-anti-drone-zones-155-defence-sites-2026"
+  },
+  {
+    "id": "tesla-delivers-first-cybercab-private-customer",
+    "title": "Tesla Delivers Its First Cybercab to a Private Customer",
+    "dek": "The two-seat robotaxi has no steering wheel or pedals, costs $29,990 plus a monthly subscription, and arrives while federal regulators examine whether it meets safety standards.",
+    "cat": "Technology",
+    "date": "Dec 24, 2026",
+    "url": "/story/tesla-delivers-first-cybercab-private-customer"
+  },
+  {
     "id": "us-china-trade-truce-extended-july-2027",
     "title": "U.S. and China Extend Trade Truce to July 2027, but Chip Fight Still Looms",
     "dek": "Washington and Beijing agreed to keep their tariff truce in place for six more months, even as Congress moves to tighten access to advanced American chips and Beijing warns of countermeasures.",

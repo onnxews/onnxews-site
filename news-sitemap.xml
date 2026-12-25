@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/kinshasa-floods-kill-at-least-115-congo-capital-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Kinshasa Floods Kill at Least 115 in Four Days of Torrential Rain in Congo Capital</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/sheikh-hasina-party-says-return-bangladesh-december-28-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Sheikh Hasina&#x27;s Party Says She Will Return to Bangladesh on Dec. 28 Despite Death Sentence</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/iran-guards-threaten-us-ai-infrastructure-ashes-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Iran&#x27;s Guards Threaten to Turn US AI Infrastructure in Region &#x27;Into Ashes&#x27; if Attacks Resume</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/imperial-brands-minded-recommend-30-2-billion-altria-japan-tobacco-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Imperial Brands Says It Is Minded to Recommend £30.2 Billion Altria and Japan Tobacco Takeover</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/astronauts-christmas-eve-spacewalk-iss-cooling-pump-stuck-clamp-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Astronauts&#x27; Christmas Eve Spacewalk Stalls on Stuck Clamp in ISS Cooling Pump Repair</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/finland-says-object-downed-over-ostrobothnia-likely-russian-kh-101-missile-2026</loc>
     <news:news>
       <news:publication>

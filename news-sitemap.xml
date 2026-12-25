@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/bears-beat-packers-21-19-christmas-clinch-playoff-berth-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Bears Beat Packers 21-19 on Christmas Day to Clinch Playoff Berth as Swift Scores Twice</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/israel-probe-tamir-nimrodi-likely-killed-own-airstrike-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Israel Says Captive Soldier Tamir Nimrodi Was Likely Killed by Its Own Airstrike Two Days After Oct. 7</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/turkey-s-400-indonesia-transfer-reports-denied-jakarta-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Turkey Says It Is Giving Up Its Russian S-400s, but Indonesia Denies Any Shipment Is Coming</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/japan-record-10-25-billion-host-nation-support-us-troops-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Japan Agrees Record $10.25 Billion to Host US Troops as Defence Spending Jumps by Half</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/taliban-bar-women-polio-vaccinators-afghanistan-50-cases-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Taliban Bar Women From Polio Vaccination as Afghanistan Cases Reach 50, the World&#x27;s Highest</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/kinshasa-floods-kill-at-least-115-congo-capital-2026</loc>
     <news:news>
       <news:publication>

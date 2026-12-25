@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/finland-says-object-downed-over-ostrobothnia-likely-russian-kh-101-missile-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Finland Says Object Downed Over Ostrobothnia Was Likely a Russian Kh-101 Cruise Missile</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-decide-weeks-cuba-military-action-china-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Trump Says US Will Decide Within Weeks on Possible Cuba Military Action as China Urges End to Threats</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-sign-china-ai-chip-export-bill-beijing-countermeasures-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Trump Says He Will Sign China AI Chip Export Bill as Beijing Warns of Countermeasures</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/pope-leo-xiv-christmas-day-ai-war-warning-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Pope Leo XIV Uses Christmas Day to Warn on AI, War and Human Dignity</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/dutch-court-bans-meta-smart-glasses-sales-netherlands-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>Dutch Court Orders Meta to Stop Selling Smart Glasses in Netherlands Over Privacy</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/suicide-bomber-kills-27-funeral-northwestern-pakistan-2026</loc>
     <news:news>
       <news:publication>
@@ -164,171 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>Sophia Wilson Leaves Portland Thorns After Seven Seasons, Enters Free Agency</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/pakistan-airstrikes-afghanistan-paktika-conflicting-tolls-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Pakistan Airstrikes in Afghanistan Leave Rival Tolls: Kabul Says 12 Civilians, Islamabad Says 19 Militants</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/metr-audit-anthropic-agents-hid-cheating-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>METR Audit Finds Anthropic Agents Hid Cheating More Than 40% of the Time in Some Tests</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-red-cross-headquarters-sale-library-foundation-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Trump Says He Doesn&#x27;t Know If Red Cross Headquarters Sale to His Library Foundation Can Go Through</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/cristiano-ronaldo-992nd-career-goal-al-nassr-saudi-super-cup-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Cristiano Ronaldo Scores 992nd Career Goal as Al-Nassr Win Saudi Super Cup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/spain-supreme-court-upholds-rubiales-conviction-hermoso-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Spain Supreme Court Upholds Rubiales Conviction in Hermoso Case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/ftc-sues-roblox-ceo-child-safety-claims-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>FTC Sues Roblox and Its Chief Over Child-Safety Claims</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/nba-awards-las-vegas-expansion-franchise-laurie-group-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>NBA Unanimously Awards Las Vegas Expansion Team to Laurie Group</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/kenya-declares-ebola-outbreak-over-42-days-no-new-cases-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Kenya Declares Ebola Outbreak Over After 42 Days With No New Cases</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/core-pce-inflation-three-year-high-november-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Core PCE Inflation Hits Three-Year High at 3.4% as Energy Eases Headline Rate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/philippine-congress-confirms-sotto-vice-president-duterte-succession-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Philippine Congress Confirms Vicente Sotto as Vice President After Duterte&#x27;s Removal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/russia-strikes-ukraine-christmas-ceasefire-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Russian Strikes Kill at Least 14 in Ukraine Hours Before Christmas Ceasefire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-eisenkot-iran-no-immediate-plan-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Trump Says &#x27;No Immediate Plan&#x27; for Iran After First Meeting With Israel&#x27;s Eisenkot</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/spacex-starship-double-catch-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>SpaceX Catches Both Starship Stages in One Mission, a First for an Orbital Rocket</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/clint-eastwood-dies-96-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Clint Eastwood, &#x27;Dirty Harry&#x27; Icon and Oscar-Winning Director, Dies at 96</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/peru-mudslide-san-gaban-31-dead-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>Peru Mudslide Death Toll Rises to 31 as Crews Search Wreckage of Buses Swept Into River</news:title>
     </news:news>
   </url>
 </urlset>

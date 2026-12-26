@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/brazil-retirement-home-fire-kills-14-christmas-porto-belo-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Christmas Fire at Brazil Retirement Home Kills at Least 14 as Oxygen Cylinders Speed the Blaze</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/coinbase-christmas-deposit-bug-86-million-withdrawals-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Coinbase Confirms Christmas Deposit Bug as Trackers Count $86 Million in Withdrawals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/south-korea-nuclear-submarine-construction-process-lee-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>South Korea Says Nuclear Submarine Process Has Begun, but the Fuel Must Still Come From the US</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/kim-jong-un-samjiyon-ski-resort-daughter-ju-ae-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Kim Jong Un Opens Samjiyon Ski Resort With Daughter Ju Ae Skiing for the Cameras</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/aston-villa-beat-leeds-2-0-gruev-own-goal-boxing-day-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Gruev&#x27;s 30-Metre Own Goal Seals Aston Villa&#x27;s 2-0 Boxing Day Win Over Leeds</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/russia-hits-kyiv-missiles-christmas-ceasefire-ends-2026</loc>
     <news:news>
       <news:publication>

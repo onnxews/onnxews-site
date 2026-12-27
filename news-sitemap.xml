@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/nigeria-christmas-food-stampede-bauchi-20-women-killed-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Second Nigeria Christmas Food Stampede in Two Days Kills 20 Women in Bauchi</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/israel-kills-11-gaza-hamas-west-bank-chief-owewi-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Israeli Strikes Kill 11 in Gaza, Including Hamas West Bank Chief and a 12-Year-Old</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/florida-st-petersburg-stabbing-three-children-woman-killed-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Man Charged With Murdering Three Children and a Woman in Florida Apartment After Christmas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/disney-first-studio-6-billion-box-office-2026-avengers-doomsday</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Disney Becomes First Studio Past $6 Billion at the 2026 Global Box Office as Avengers: Doomsday Hits $1.54 Billion</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/ai-hackers-breach-50-chinese-payment-firms-erp-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>AI Hackers Breach Settlement Accounts at More Than 50 Chinese Payment Firms, Caixin Reports</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/israel-kills-hezbollah-chief-bilal-abu-issa-beirut-2026</loc>
     <news:news>
       <news:publication>

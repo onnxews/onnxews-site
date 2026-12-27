@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/iraq-highest-alert-kataib-hezbollah-us-embassy-warning-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Iraq Puts Forces on Highest Alert After Kataib Hezbollah Tells Residents to Move Away From US Embassy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/ecuador-floods-landslides-kill-17-esmeraldas-el-nino-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>El Nino Floods and Landslides Kill at Least 17 in Ecuador as Homes Are Buried in Esmeraldas</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/pakistan-closes-al-jazeera-islamabad-bureau-lapsed-permits-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Pakistan Closes Al Jazeera&#x27;s Islamabad Bureau Over Lapsed Permits After Row Over Attack Coverage</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/new-york-data-center-law-hochul-moratorium-fee-vote-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>New York Freezes Large Data Center Permits, but the $1 Million Per Megawatt Fee Still Needs a Vote</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/bills-beat-broncos-24-20-allen-moore-christmas-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Allen Finds Moore From 46 Yards With 70 Seconds Left as Bills Beat Broncos 24-20 on Christmas Day</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/brazil-retirement-home-fire-kills-14-christmas-porto-belo-2026</loc>
     <news:news>
       <news:publication>

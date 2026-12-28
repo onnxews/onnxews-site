@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/us-strikes-havana-naval-shipyard-cuba-drones-trump-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>US Strikes Havana Naval Shipyard as Trump Says Cuba Drone Program Destroyed; Havana Denies Threat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/ukraine-first-all-domestic-missile-strike-russia-elektrodetal-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Ukraine Says It Struck Russia Using Only Its Own Missiles for the First Time, Targeting Elektrodetal Plant</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/congo-ebola-14001-cases-7066-deaths-bundibugyo-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Congo Ebola Outbreak Passes 14,000 Confirmed Cases and 7,066 Deaths as Attacks Hamper Response</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-ban-remittances-somalia-executive-order-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Trump Says He Will Ban Money Transfers From the US to Somalia, Targeting a Lifeline Worth a Quarter of Its Economy</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/singapore-charges-megaspeed-576-nvidia-servers-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Singapore Charges Megaspeed Over Alleged Illegal Transfer of 576 Nvidia-Chip Servers Worth $161.84 Million</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/cameroon-stadium-crush-21-killed-tiakola-concert-yaounde-2026</loc>
     <news:news>
       <news:publication>
@@ -164,171 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>Cooper Flagg, at 20, Becomes Youngest Ever With 40 Points and 15 Assists as Mavs Rally Past Suns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/iraq-highest-alert-kataib-hezbollah-us-embassy-warning-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Iraq Puts Forces on Highest Alert After Kataib Hezbollah Tells Residents to Move Away From US Embassy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/ecuador-floods-landslides-kill-17-esmeraldas-el-nino-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>El Nino Floods and Landslides Kill at Least 17 in Ecuador as Homes Are Buried in Esmeraldas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/pakistan-closes-al-jazeera-islamabad-bureau-lapsed-permits-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Pakistan Closes Al Jazeera&#x27;s Islamabad Bureau Over Lapsed Permits After Row Over Attack Coverage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/new-york-data-center-law-hochul-moratorium-fee-vote-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>New York Freezes Large Data Center Permits, but the $1 Million Per Megawatt Fee Still Needs a Vote</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/bills-beat-broncos-24-20-allen-moore-christmas-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Allen Finds Moore From 46 Yards With 70 Seconds Left as Bills Beat Broncos 24-20 on Christmas Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/brazil-retirement-home-fire-kills-14-christmas-porto-belo-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Christmas Fire at Brazil Retirement Home Kills at Least 14 as Oxygen Cylinders Speed the Blaze</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/coinbase-christmas-deposit-bug-86-million-withdrawals-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Coinbase Confirms Christmas Deposit Bug as Trackers Count $86 Million in Withdrawals</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/south-korea-nuclear-submarine-construction-process-lee-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>South Korea Says Nuclear Submarine Process Has Begun, but the Fuel Must Still Come From the US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/kim-jong-un-samjiyon-ski-resort-daughter-ju-ae-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Kim Jong Un Opens Samjiyon Ski Resort With Daughter Ju Ae Skiing for the Cameras</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/aston-villa-beat-leeds-2-0-gruev-own-goal-boxing-day-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Gruev&#x27;s 30-Metre Own Goal Seals Aston Villa&#x27;s 2-0 Boxing Day Win Over Leeds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/russia-hits-kyiv-missiles-christmas-ceasefire-ends-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Russia Hits Kyiv With Missiles an Hour After Christmas Ceasefire Ends, Cutting Water and Power</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/boko-haram-kills-56-chadian-soldiers-lake-chad-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Boko Haram Kills 56 Chadian Soldiers in Five-Hour Lake Chad Battle, Army Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/doj-refuses-garcia-epstein-records-reading-room-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>Justice Department Refuses to Hand Over Epstein Records to Incoming Oversight Chair, Offers Reading Room Instead</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/south-korea-customs-suspected-ai-hack-860000-travellers-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>South Korea Says Suspected AI Hack of Customs Site May Have Exposed Data of 860,000 Travellers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/lebron-76ers-beat-lakers-bronny-father-son-christmas-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>LeBron Beats the Lakers and Faces Bronny as Father and Son Make NBA History on Christmas Day</news:title>
     </news:news>
   </url>
 </urlset>

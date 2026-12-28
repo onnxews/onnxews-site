@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/sheikh-hasina-blocked-border-return-bangladesh-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Sheikh Hasina Turned Back at Bangladesh Border as Son Says Another Return Attempt Is Unlikely</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/sudan-recalls-ambassador-ethiopia-aggressor-state-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Sudan Recalls Ambassador and Brands Ethiopia an &#x27;Aggressor State&#x27; After Border Fighting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/japan-executes-satoshi-uematsu-care-home-killer-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Japan Executes Satoshi Uematsu, Who Killed 19 People at a Care Home in 2016</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/new-jersey-noreaster-state-emergency-floods-power-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Nor&#x27;easter Puts All of New Jersey Under a State of Emergency as Rivers Rise and Thousands Lose Power</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/chiefs-beat-49ers-20-9-mahomes-defense-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Chiefs Hold 49ers Without a Touchdown in 20-9 Win to End San Francisco&#x27;s Seven-Game Streak</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/us-strikes-havana-naval-shipyard-cuba-drones-trump-2026</loc>
     <news:news>
       <news:publication>

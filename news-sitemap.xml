@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/cameroon-stadium-crush-21-killed-tiakola-concert-yaounde-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>At Least 21 Killed in Cameroon Stadium Crush Before Tiakola Concert in Yaounde</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/houthi-missile-debris-kills-two-women-riyadh-24-injured-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Debris From Intercepted Houthi Missile Kills Two Women in Riyadh and Injures 24</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/paraguay-evacuates-alberdi-7500-el-nino-floods-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Paraguay Races to Evacuate Town of 7,500 Before El Nino Floods Cut Its Only Road</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/american-dream-mall-shooting-no-injuries-no-arrests-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Shot Fired Inside American Dream Mall Sends Shoppers Sheltering; No Injuries or Arrests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/los-angeles-speed-camera-fines-500-first-26-sites-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Los Angeles Speed Cameras Start Issuing Fines up to $500 After 216,186 Warnings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/nigeria-christmas-food-stampede-bauchi-20-women-killed-2026</loc>
     <news:news>
       <news:publication>

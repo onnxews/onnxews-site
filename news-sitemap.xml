@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/california-atmospheric-river-sierra-blizzard-12-feet-snow-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>California Braces for Atmospheric River as Sierra Nevada Faces Up to 12 Feet of Snow</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-calls-federal-reserve-biggest-most-dangerous-enemy-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Trump Calls the Federal Reserve America&#x27;s &#x27;Biggest and Most Dangerous Enemy&#x27; as Rates Sit at 4.25%</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/israel-pounds-bekaa-nabi-chit-hezbollah-commander-funeral-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Israel Pounds Lebanon&#x27;s Bekaa Valley a Day After Killing Hezbollah&#x27;s Military Commander</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/springer-nature-nature-offline-cybersecurity-incident-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Nature and SpringerLink Stay Offline as Springer Nature Investigates Cybersecurity Incident</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/ice-custody-deaths-33-record-deadliest-year-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Three December Deaths Push ICE Custody Toll to 33, the Deadliest Year on Record</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/sheikh-hasina-blocked-border-return-bangladesh-2026</loc>
     <news:news>
       <news:publication>

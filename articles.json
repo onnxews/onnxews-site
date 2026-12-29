@@ -1,5 +1,45 @@
 [
   {
+    "id": "gaza-death-toll-reaches-75000-health-ministry-2026",
+    "title": "Gaza Death Toll Reaches 75,000, Health Ministry Says, More Than a Year Into Ceasefire",
+    "dek": "Gaza's Health Ministry said Monday the recorded Palestinian death toll from the war has reached 75,000, with more than 1,800 people killed since the October 2025 ceasefire took effect and operations continuing under Israel's new government.",
+    "cat": "World",
+    "date": "Dec 29, 2026",
+    "url": "/story/gaza-death-toll-reaches-75000-health-ministry-2026"
+  },
+  {
+    "id": "iran-rejects-us-talks-hormuz-tankers-hit-2026",
+    "title": "Iran Rejects U.S. Talks Until Blockade Ends as Two Hormuz Tankers Are Hit Off Oman",
+    "dek": "Two tankers were struck by unknown projectiles near Oman on Monday, injuring one crew member, on the same day Tehran said it will not negotiate with Washington while sanctions and the American naval blockade remain in force.",
+    "cat": "World",
+    "date": "Dec 29, 2026",
+    "url": "/story/iran-rejects-us-talks-hormuz-tankers-hit-2026"
+  },
+  {
+    "id": "anthropic-removes-claude-desktop-umber-finch-device-check-2026",
+    "title": "Anthropic Removes Claude Desktop 'Umber Finch' Device Check After Developers Expose It",
+    "dek": "Anthropic says its undisclosed fraud-prevention test ran from December 15 to 27 on fewer than 10% of personal Claude Desktop accounts, is now off for everyone, and its data is being deleted, after outside developers reverse-engineered the module over Christmas.",
+    "cat": "Technology",
+    "date": "Dec 29, 2026",
+    "url": "/story/anthropic-removes-claude-desktop-umber-finch-device-check-2026"
+  },
+  {
+    "id": "taiwan-mydata-breach-458986-households-2026",
+    "title": "Taiwan Says AI-Assisted Attack May Have Exposed MyData Records for 458,986 Households",
+    "dek": "Taiwan's Ministry of Digital Affairs disclosed Tuesday that an attacker used AI tools to bypass a MyData identity check and may have downloaded or viewed household registration data for 458,986 households, about 4.6% of the national register.",
+    "cat": "Technology",
+    "date": "Dec 29, 2026",
+    "url": "/story/taiwan-mydata-breach-458986-households-2026"
+  },
+  {
+    "id": "nasa-artemis-iii-short-stack-rolls-to-pad-39b-2026",
+    "title": "NASA Rolls Artemis III Short Stack to Pad 39B for Tanking Test of Redesigned Fittings",
+    "dek": "NASA's Artemis III Space Launch System rocket, in short stack form without its upper stage or Orion, rolled to Launch Pad 39B on Monday ahead of a tanking test aimed at hydrogen fittings that leaked on both previous Artemis rockets.",
+    "cat": "Technology",
+    "date": "Dec 29, 2026",
+    "url": "/story/nasa-artemis-iii-short-stack-rolls-to-pad-39b-2026"
+  },
+  {
     "id": "california-atmospheric-river-sierra-blizzard-12-feet-snow-2026",
     "title": "California Braces for Atmospheric River as Sierra Nevada Faces Up to 12 Feet of Snow",
     "dek": "Governor Gavin Newsom ordered a round-the-clock state response on Monday as forecasters warned of a prolonged storm sequence from Tuesday into the new year, with 6 to 12 feet of mountain snow, flooding rain and winds above 50 mph.",

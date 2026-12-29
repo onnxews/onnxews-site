@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/russia-ukraine-700-for-700-prisoner-swap-december-30-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Russia and Ukraine Agree 700-for-700 Prisoner Swap for December 30-31, Completing 1,702-a-Side Deal</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/us-goods-trade-deficit-record-162-7-billion-november-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>U.S. Goods Trade Deficit Widens to Record $162.7 Billion in November as Capital Goods Imports Surge</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/harry-potter-hbo-premiere-46-8-million-viewers-record-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>&#x27;Harry Potter&#x27; Draws 46.8 Million Viewers in Three Days, the Biggest Series Premiere in HBO History</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/proofpoint-completes-6-3-billion-varonis-acquisition-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Proofpoint Completes $6.3 Billion All-Cash Acquisition of Varonis, Taking the Data Security Firm Private</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/pritchard-28-points-seven-threes-celtics-12th-straight-win-cavaliers-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Pritchard Scores 28 With Seven Threes as Celtics Beat Cavaliers 134-120 for 12th Straight Win</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/gaza-death-toll-reaches-75000-health-ministry-2026</loc>
     <news:news>
       <news:publication>

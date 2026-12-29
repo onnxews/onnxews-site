@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/gaza-death-toll-reaches-75000-health-ministry-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Gaza Death Toll Reaches 75,000, Health Ministry Says, More Than a Year Into Ceasefire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/iran-rejects-us-talks-hormuz-tankers-hit-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Iran Rejects U.S. Talks Until Blockade Ends as Two Hormuz Tankers Are Hit Off Oman</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/anthropic-removes-claude-desktop-umber-finch-device-check-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Anthropic Removes Claude Desktop &#x27;Umber Finch&#x27; Device Check After Developers Expose It</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/taiwan-mydata-breach-458986-households-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>Taiwan Says AI-Assisted Attack May Have Exposed MyData Records for 458,986 Households</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/nasa-artemis-iii-short-stack-rolls-to-pad-39b-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>NASA Rolls Artemis III Short Stack to Pad 39B for Tanking Test of Redesigned Fittings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/california-atmospheric-river-sierra-blizzard-12-feet-snow-2026</loc>
     <news:news>
       <news:publication>
@@ -164,171 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-28</news:publication_date>
       <news:title>Singapore Charges Megaspeed Over Alleged Illegal Transfer of 576 Nvidia-Chip Servers Worth $161.84 Million</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/cameroon-stadium-crush-21-killed-tiakola-concert-yaounde-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>At Least 21 Killed in Cameroon Stadium Crush Before Tiakola Concert in Yaounde</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/houthi-missile-debris-kills-two-women-riyadh-24-injured-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Debris From Intercepted Houthi Missile Kills Two Women in Riyadh and Injures 24</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/paraguay-evacuates-alberdi-7500-el-nino-floods-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Paraguay Races to Evacuate Town of 7,500 Before El Nino Floods Cut Its Only Road</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/american-dream-mall-shooting-no-injuries-no-arrests-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Shot Fired Inside American Dream Mall Sends Shoppers Sheltering; No Injuries or Arrests</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/los-angeles-speed-camera-fines-500-first-26-sites-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Los Angeles Speed Cameras Start Issuing Fines up to $500 After 216,186 Warnings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/nigeria-christmas-food-stampede-bauchi-20-women-killed-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Second Nigeria Christmas Food Stampede in Two Days Kills 20 Women in Bauchi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/israel-kills-11-gaza-hamas-west-bank-chief-owewi-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Israeli Strikes Kill 11 in Gaza, Including Hamas West Bank Chief and a 12-Year-Old</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/florida-st-petersburg-stabbing-three-children-woman-killed-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Man Charged With Murdering Three Children and a Woman in Florida Apartment After Christmas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/disney-first-studio-6-billion-box-office-2026-avengers-doomsday</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Disney Becomes First Studio Past $6 Billion at the 2026 Global Box Office as Avengers: Doomsday Hits $1.54 Billion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/ai-hackers-breach-50-chinese-payment-firms-erp-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>AI Hackers Breach Settlement Accounts at More Than 50 Chinese Payment Firms, Caixin Reports</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/israel-kills-hezbollah-chief-bilal-abu-issa-beirut-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Israel Kills Hezbollah Military Chief Bilal Abu Issa in Strike South of Beirut</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/sk-hynix-hbm4e-mass-production-eight-stack-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>SK hynix Starts Mass Production of Eight-Stack HBM4E Ahead of Schedule</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/tel-aviv-protest-31-officers-hurt-100-arrested-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Tel Aviv Highway Protest Turns Violent: 31 Officers Hurt and About 100 Arrested</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/serbia-votes-president-vucic-party-boycott-saicic-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Serbia Votes for President Without the Party That Ruled It for 14 Years</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/cooper-flagg-41-15-mavericks-rally-suns-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>Cooper Flagg, at 20, Becomes Youngest Ever With 40 Points and 15 Assists as Mavs Rally Past Suns</news:title>
     </news:news>
   </url>
 </urlset>

@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/chicago-passes-17-6-billion-budget-27-23-avoids-shutdown-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Chicago Passes Record $17.6 Billion Budget 27-23 Hours Before Deadline, Averting First-Ever Shutdown</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/meta-ai-chief-alexandr-wang-apologizes-stupid-humans-audio-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Meta AI Chief Alexandr Wang Apologizes for Calling Humans &#x27;Stupid&#x27; in Leaked Private Audio</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/taiwan-f16-jets-collide-catch-fire-tucson-airport-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Two Taiwan F-16 Jets Collide and Catch Fire on Tucson Taxiway After Lead Jet Is Told to Stop</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/oracle-broadcom-15-7-billion-loan-openai-jalapeno-chips-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Oracle Arranges Up to $15.7 Billion Broadcom Loan to Buy OpenAI&#x27;s Jalapeño Chips, Report Says</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/cardinals-fire-gm-monti-ossenfort-19-47-record-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Cardinals Fire GM Monti Ossenfort With Two Games Left After 19-47 Run</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/russia-massive-strike-ukraine-223-miners-new-year-ceasefire-2026</loc>
     <news:news>
       <news:publication>

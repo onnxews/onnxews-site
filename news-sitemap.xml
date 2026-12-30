@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/russia-massive-strike-ukraine-223-miners-new-year-ceasefire-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Russia Pounds Ukraine&#x27;s Power Grid Hours Before New Year Ceasefire, Trapping 223 Miners Underground</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/warriors-acquire-anthony-davis-draymond-green-wizards-trade-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Warriors Land Anthony Davis and Send Draymond Green to Washington in Blockbuster Trade, Reports Say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/victor-manuel-rocha-citizenship-revoked-cuban-spy-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Former Ambassador Victor Manuel Rocha Stripped of U.S. Citizenship After Decades Spying for Cuba</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/hyundai-kia-80-million-settlement-engine-fires-states-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Hyundai and Kia Agree to $80 Million Settlement With All 50 States Over Engines That Could Catch Fire</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/astronauts-restore-iss-cooling-loop-third-spacewalk-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Astronauts Restore Space Station Cooling After Third Spacewalk in a Week Fixes Failed Pump</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/google-hacker-stole-gemini-4-hydrogen-carbon-code-christmas-2026</loc>
     <news:news>
       <news:publication>
@@ -164,171 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
       <news:title>NASA Rolls Artemis III Short Stack to Pad 39B for Tanking Test of Redesigned Fittings</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/california-atmospheric-river-sierra-blizzard-12-feet-snow-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>California Braces for Atmospheric River as Sierra Nevada Faces Up to 12 Feet of Snow</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-calls-federal-reserve-biggest-most-dangerous-enemy-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Trump Calls the Federal Reserve America&#x27;s &#x27;Biggest and Most Dangerous Enemy&#x27; as Rates Sit at 4.25%</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/israel-pounds-bekaa-nabi-chit-hezbollah-commander-funeral-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Israel Pounds Lebanon&#x27;s Bekaa Valley a Day After Killing Hezbollah&#x27;s Military Commander</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/springer-nature-nature-offline-cybersecurity-incident-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Nature and SpringerLink Stay Offline as Springer Nature Investigates Cybersecurity Incident</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/ice-custody-deaths-33-record-deadliest-year-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Three December Deaths Push ICE Custody Toll to 33, the Deadliest Year on Record</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/sheikh-hasina-blocked-border-return-bangladesh-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Sheikh Hasina Turned Back at Bangladesh Border as Son Says Another Return Attempt Is Unlikely</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/sudan-recalls-ambassador-ethiopia-aggressor-state-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Sudan Recalls Ambassador and Brands Ethiopia an &#x27;Aggressor State&#x27; After Border Fighting</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/japan-executes-satoshi-uematsu-care-home-killer-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Japan Executes Satoshi Uematsu, Who Killed 19 People at a Care Home in 2016</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/new-jersey-noreaster-state-emergency-floods-power-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Nor&#x27;easter Puts All of New Jersey Under a State of Emergency as Rivers Rise and Thousands Lose Power</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/chiefs-beat-49ers-20-9-mahomes-defense-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Chiefs Hold 49ers Without a Touchdown in 20-9 Win to End San Francisco&#x27;s Seven-Game Streak</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/us-strikes-havana-naval-shipyard-cuba-drones-trump-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>US Strikes Havana Naval Shipyard as Trump Says Cuba Drone Program Destroyed; Havana Denies Threat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/ukraine-first-all-domestic-missile-strike-russia-elektrodetal-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Ukraine Says It Struck Russia Using Only Its Own Missiles for the First Time, Targeting Elektrodetal Plant</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/congo-ebola-14001-cases-7066-deaths-bundibugyo-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Congo Ebola Outbreak Passes 14,000 Confirmed Cases and 7,066 Deaths as Attacks Hamper Response</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-ban-remittances-somalia-executive-order-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Trump Says He Will Ban Money Transfers From the US to Somalia, Targeting a Lifeline Worth a Quarter of Its Economy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/singapore-charges-megaspeed-576-nvidia-servers-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Singapore Charges Megaspeed Over Alleged Illegal Transfer of 576 Nvidia-Chip Servers Worth $161.84 Million</news:title>
     </news:news>
   </url>
 </urlset>

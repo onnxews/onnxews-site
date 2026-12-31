@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/trump-weighs-new-iran-strikes-oil-jumps-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Trump Weighs New Iran Strikes as Oil Jumps More Than 6% and Tehran Warns of &#x27;Painful&#x27; War</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/fed-minutes-almost-all-officials-more-2027-hikes-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Fed Minutes Show Almost All Officials Back More Rate Hikes in 2027 as Inflation Progress Stalls</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/rose-parade-postponed-first-time-weather-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Rose Parade Postponed for First Time in 138 Years as Atmospheric River Targets Pasadena</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-signs-chinese-car-ban-until-2042-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Trump Signs Law Banning Chinese Cars From U.S. Market Through at Least 2042</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/carlsen-wins-10th-world-blitz-title-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Magnus Carlsen Wins 10th World Blitz Title, Beating 18-Year-Old Ediz Gurel in Istanbul Final</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/snap-pay-350-million-39-states-snapchat-teen-safety-2026</loc>
     <news:news>
       <news:publication>
@@ -164,171 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-30</news:publication_date>
       <news:title>Astronauts Restore Space Station Cooling After Third Spacewalk in a Week Fixes Failed Pump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/google-hacker-stole-gemini-4-hydrogen-carbon-code-christmas-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Hacker Stole Code From Two Google Gemini Models in Christmas Breach, Company Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/five-ai-ceos-testify-house-energy-commerce-february-9-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Five AI Chiefs to Testify Together Before House Panel on February 9 as Democrats Promise Guardrails</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/johnson-johnson-moves-ahead-5-5-billion-talc-settlement-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Johnson &amp; Johnson Moves Ahead With $5.5 Billion Talc Settlement After Winning Plaintiff Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/gibbs-two-touchdowns-lions-beat-giants-17-10-nfc-north-bears-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Gibbs Scores Twice as Lions Hold Off Giants 17-10 to Set Up NFC North Title Game at Chicago</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/ovechkin-1700th-point-capitals-beat-oilers-4-2-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Ovechkin Reaches 1,700 Points as Capitals Beat Oilers 4-2 in His Last Scheduled Meeting With McDavid</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/russia-ukraine-700-for-700-prisoner-swap-december-30-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Russia and Ukraine Agree 700-for-700 Prisoner Swap for December 30-31, Completing 1,702-a-Side Deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/us-goods-trade-deficit-record-162-7-billion-november-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>U.S. Goods Trade Deficit Widens to Record $162.7 Billion in November as Capital Goods Imports Surge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/harry-potter-hbo-premiere-46-8-million-viewers-record-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>&#x27;Harry Potter&#x27; Draws 46.8 Million Viewers in Three Days, the Biggest Series Premiere in HBO History</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/proofpoint-completes-6-3-billion-varonis-acquisition-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Proofpoint Completes $6.3 Billion All-Cash Acquisition of Varonis, Taking the Data Security Firm Private</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/pritchard-28-points-seven-threes-celtics-12th-straight-win-cavaliers-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Pritchard Scores 28 With Seven Threes as Celtics Beat Cavaliers 134-120 for 12th Straight Win</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/gaza-death-toll-reaches-75000-health-ministry-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Gaza Death Toll Reaches 75,000, Health Ministry Says, More Than a Year Into Ceasefire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/iran-rejects-us-talks-hormuz-tankers-hit-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Iran Rejects U.S. Talks Until Blockade Ends as Two Hormuz Tankers Are Hit Off Oman</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/anthropic-removes-claude-desktop-umber-finch-device-check-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Anthropic Removes Claude Desktop &#x27;Umber Finch&#x27; Device Check After Developers Expose It</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/taiwan-mydata-breach-458986-households-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>Taiwan Says AI-Assisted Attack May Have Exposed MyData Records for 458,986 Households</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/nasa-artemis-iii-short-stack-rolls-to-pad-39b-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>NASA Rolls Artemis III Short Stack to Pad 39B for Tanking Test of Redesigned Fittings</news:title>
     </news:news>
   </url>
 </urlset>

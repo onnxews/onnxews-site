@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/snap-pay-350-million-39-states-snapchat-teen-safety-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Snap to Pay About $350 Million and Rework Snapchat for Teens in Settlement With 39 Attorneys General</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/leverkusen-building-collapse-eight-dead-arrest-warrant-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Eight Dead in Leverkusen Building Collapse as Court Issues Arrest Warrant for 56-Year-Old Resident</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/lebron-james-sits-42nd-birthday-oldest-triple-double-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>LeBron James Sits Out His 42nd Birthday a Night After the Oldest Triple-Double in NBA History</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/sk-hynix-asml-6-53-billion-euro-duv-order-2028-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>SK Hynix Orders 6.53 Billion Euros of ASML Chipmaking Tools, Its Second Huge ASML Deal This Year</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/yosemite-closes-entire-park-winter-storm-new-years-day-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>Yosemite Closes the Entire Park Until New Year&#x27;s Day as Storm Brings Up to 12 Inches of Rain</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/chicago-passes-17-6-billion-budget-27-23-avoids-shutdown-2026</loc>
     <news:news>
       <news:publication>

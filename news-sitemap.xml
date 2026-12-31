@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/cia-cuba-drones-could-not-reach-us-missiles-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>CIA Found Cuban Drones Could Not Reach U.S. and Intelligence Sees No Missile Program, Reports Say</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/turkey-tour-bus-plunges-ravine-23-killed-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Tour Bus Plunges 164 Feet Into Ravine in Eastern Turkey, Killing 23 on New Year Trip to Georgia</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-refined-copper-tariff-15-percent-2027-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Trump Imposes 15% Tariff on Refined Copper From January 1, Doubling to 30% in 2028</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/greece-social-media-ban-under-15-january-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Greece Becomes First EU Country to Ban Social Media Accounts for Children Under 15 From January 1</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/netflix-bills-broncos-36-million-christmas-record-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Bills-Broncos on Netflix Averaged 36 Million U.S. Viewers, Breaking Christmas and Streaming Records</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/trump-weighs-new-iran-strikes-oil-jumps-2026</loc>
     <news:news>
       <news:publication>

@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/kashmir-avalanche-65-killed-gg-sheikh-village-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Avalanche Buries Kashmir Village, Killing at Least 65 After Heaviest Snowfall in Decades</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/new-mexico-epstein-zorro-ranch-report-failures-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>New Mexico Report Says Epstein Used Wealth and Connections to Shield Zorro Ranch Abuse for Decades</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/norfolk-southern-165-million-east-palestine-settlements-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Norfolk Southern to Pay More Than $165 Million in Ohio and Pennsylvania East Palestine Settlements</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-signs-rotor-act-aviation-safety-potomac-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Trump Signs ROTOR Act Aviation Safety Law Nearly Two Years After Potomac Collision Killed 67</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/uganda-first-oil-january-22-pearl-sweet-2026</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Uganda Sets January 22 for First Oil Production, With First Pearl Sweet Cargo Due in April</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/cia-cuba-drones-could-not-reach-us-missiles-2026</loc>
     <news:news>
       <news:publication>

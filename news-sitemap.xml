@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/trump-raises-canadian-auto-tariffs-35-percent-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump Raises Tariffs on Canadian Cars and Core Auto Parts to 35%, as Carney Calls Move Unjustified</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/california-supreme-court-blocks-newsom-death-row-commutations-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>California Supreme Court Blocks Newsom&#x27;s Bid to Commute Hundreds of Death Sentences Days Before He Leaves Office</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/pakistan-23-soldiers-45-militants-killed-clashes-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Pakistan Says 23 Soldiers and 45 Militants Killed in Clashes in Balochistan and Khyber Pakhtunkhwa</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/trump-names-lee-zeldin-acting-un-ambassador-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump Names EPA Chief Lee Zeldin Acting U.S. Ambassador to the UN, Replacing Mike Waltz</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/al-jazeera-cameraman-killed-sudan-drone-strike-gedaref-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Al Jazeera Cameraman Killed in Drone Strike on Hotel in Sudan&#x27;s Gedaref, With Two Others Dead and 18 Wounded</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/kashmir-avalanche-65-killed-gg-sheikh-village-2026</loc>
     <news:news>
       <news:publication>
@@ -164,171 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>Magnus Carlsen Wins 10th World Blitz Title, Beating 18-Year-Old Ediz Gurel in Istanbul Final</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/snap-pay-350-million-39-states-snapchat-teen-safety-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Snap to Pay About $350 Million and Rework Snapchat for Teens in Settlement With 39 Attorneys General</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/leverkusen-building-collapse-eight-dead-arrest-warrant-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Eight Dead in Leverkusen Building Collapse as Court Issues Arrest Warrant for 56-Year-Old Resident</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/lebron-james-sits-42nd-birthday-oldest-triple-double-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>LeBron James Sits Out His 42nd Birthday a Night After the Oldest Triple-Double in NBA History</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/sk-hynix-asml-6-53-billion-euro-duv-order-2028-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>SK Hynix Orders 6.53 Billion Euros of ASML Chipmaking Tools, Its Second Huge ASML Deal This Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/yosemite-closes-entire-park-winter-storm-new-years-day-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Yosemite Closes the Entire Park Until New Year&#x27;s Day as Storm Brings Up to 12 Inches of Rain</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/chicago-passes-17-6-billion-budget-27-23-avoids-shutdown-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Chicago Passes Record $17.6 Billion Budget 27-23 Hours Before Deadline, Averting First-Ever Shutdown</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/meta-ai-chief-alexandr-wang-apologizes-stupid-humans-audio-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Meta AI Chief Alexandr Wang Apologizes for Calling Humans &#x27;Stupid&#x27; in Leaked Private Audio</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/taiwan-f16-jets-collide-catch-fire-tucson-airport-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Two Taiwan F-16 Jets Collide and Catch Fire on Tucson Taxiway After Lead Jet Is Told to Stop</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/oracle-broadcom-15-7-billion-loan-openai-jalapeno-chips-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Oracle Arranges Up to $15.7 Billion Broadcom Loan to Buy OpenAI&#x27;s Jalapeño Chips, Report Says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/cardinals-fire-gm-monti-ossenfort-19-47-record-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Cardinals Fire GM Monti Ossenfort With Two Games Left After 19-47 Run</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/russia-massive-strike-ukraine-223-miners-new-year-ceasefire-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Russia Pounds Ukraine&#x27;s Power Grid Hours Before New Year Ceasefire, Trapping 223 Miners Underground</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/warriors-acquire-anthony-davis-draymond-green-wizards-trade-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Warriors Land Anthony Davis and Send Draymond Green to Washington in Blockbuster Trade, Reports Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/victor-manuel-rocha-citizenship-revoked-cuban-spy-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Former Ambassador Victor Manuel Rocha Stripped of U.S. Citizenship After Decades Spying for Cuba</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/hyundai-kia-80-million-settlement-engine-fires-states-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Hyundai and Kia Agree to $80 Million Settlement With All 50 States Over Engines That Could Catch Fire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/astronauts-restore-iss-cooling-loop-third-spacewalk-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Astronauts Restore Space Station Cooling After Third Spacewalk in a Week Fixes Failed Pump</news:title>
     </news:news>
   </url>
 </urlset>

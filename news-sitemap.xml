@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/trump-revives-communist-control-act-cuba-ties-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump Revives 1954 Communist Control Act, Ordering Justice Department to Weigh Liability Over Cuba Ties</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/federal-panel-approves-trump-dc-golf-promenade-projects-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Federal Panel Approves Trump&#x27;s East Potomac Golf Overhaul and Lincoln Memorial Promenade in New Year&#x27;s Eve Marathon</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/virginia-cyber-emergency-christmas-attacks-spanberger-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Virginia Declares Cyber Emergency After Christmas Attacks on Benefits Systems, Becoming Fifth State This Month</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/bengals-clinch-afc-north-ravens-overtime-burrow-chase-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Burrow and Chase Lead Bengals Past Ravens 37-30 in Overtime to Clinch AFC North on New Year&#x27;s Eve</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/grok-5-beta-spacexsi-launch-benchmarks-pricing-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>SpaceX Launches Grok 5 in Closed Beta, a 1.8-Trillion-Parameter Model That Trails Rivals on the Independent Index</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/trump-raises-canadian-auto-tariffs-35-percent-2027</loc>
     <news:news>
       <news:publication>

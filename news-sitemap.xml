@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/us-israel-resume-major-strikes-iran-mother-of-all-bombs-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>U.S. and Israel Resume Major Strikes on Iran, Dropping &#x27;Mother of All Bombs&#x27; as Tehran Retaliates Across the Region</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/democrats-take-congress-war-powers-impeachment-iran-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Democrats Take Control of Congress Sunday Vowing a War Powers Vote and Impeachment Articles Over the Iran Strikes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/bangladesh-police-chief-nine-killed-hasina-supporters-gopalganj-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Bangladesh Police Chief Says Nine Killed as Security Forces Fire on Hasina Supporters in Gopalganj</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/new-york-raise-act-frontier-ai-72-hour-reporting-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>New York&#x27;s RAISE Act Takes Effect, Putting Frontier AI Developers Under 72-Hour Incident Reporting</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/paul-george-33-celtics-beat-jazz-121-107-14th-straight-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>Paul George Scores 33 as Celtics Beat Jazz 121-107 for 14th Straight Win Without Tatum</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/trump-no-imminent-iran-strike-tehran-foreign-ministers-2027</loc>
     <news:news>
       <news:publication>
@@ -164,171 +219,6 @@
       </news:publication>
       <news:publication_date>2027-01-01</news:publication_date>
       <news:title>Al Jazeera Cameraman Killed in Drone Strike on Hotel in Sudan&#x27;s Gedaref, With Two Others Dead and 18 Wounded</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/kashmir-avalanche-65-killed-gg-sheikh-village-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Avalanche Buries Kashmir Village, Killing at Least 65 After Heaviest Snowfall in Decades</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/new-mexico-epstein-zorro-ranch-report-failures-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>New Mexico Report Says Epstein Used Wealth and Connections to Shield Zorro Ranch Abuse for Decades</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/norfolk-southern-165-million-east-palestine-settlements-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Norfolk Southern to Pay More Than $165 Million in Ohio and Pennsylvania East Palestine Settlements</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-signs-rotor-act-aviation-safety-potomac-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Trump Signs ROTOR Act Aviation Safety Law Nearly Two Years After Potomac Collision Killed 67</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/uganda-first-oil-january-22-pearl-sweet-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Uganda Sets January 22 for First Oil Production, With First Pearl Sweet Cargo Due in April</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/cia-cuba-drones-could-not-reach-us-missiles-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>CIA Found Cuban Drones Could Not Reach U.S. and Intelligence Sees No Missile Program, Reports Say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/turkey-tour-bus-plunges-ravine-23-killed-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Tour Bus Plunges 164 Feet Into Ravine in Eastern Turkey, Killing 23 on New Year Trip to Georgia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-refined-copper-tariff-15-percent-2027-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Trump Imposes 15% Tariff on Refined Copper From January 1, Doubling to 30% in 2028</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/greece-social-media-ban-under-15-january-2027</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Greece Becomes First EU Country to Ban Social Media Accounts for Children Under 15 From January 1</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/netflix-bills-broncos-36-million-christmas-record-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Bills-Broncos on Netflix Averaged 36 Million U.S. Viewers, Breaking Christmas and Streaming Records</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-weighs-new-iran-strikes-oil-jumps-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Trump Weighs New Iran Strikes as Oil Jumps More Than 6% and Tehran Warns of &#x27;Painful&#x27; War</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/fed-minutes-almost-all-officials-more-2027-hikes-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Fed Minutes Show Almost All Officials Back More Rate Hikes in 2027 as Inflation Progress Stalls</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/rose-parade-postponed-first-time-weather-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Rose Parade Postponed for First Time in 138 Years as Atmospheric River Targets Pasadena</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/trump-signs-chinese-car-ban-until-2042-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Trump Signs Law Banning Chinese Cars From U.S. Market Through at Least 2042</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://onnxews.com/story/carlsen-wins-10th-world-blitz-title-2026</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Orbit News Network</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31</news:publication_date>
-      <news:title>Magnus Carlsen Wins 10th World Blitz Title, Beating 18-Year-Old Ediz Gurel in Istanbul Final</news:title>
     </news:news>
   </url>
 </urlset>

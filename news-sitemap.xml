@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://onnxews.com/story/trump-no-imminent-iran-strike-tehran-foreign-ministers-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Trump Says No Iran Strike Is &#x27;Imminent&#x27; as Tehran Prepares to Host Five Regional Foreign Ministers</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/unifil-begins-withdrawal-lebanon-48-years-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>UNIFIL Begins Withdrawal From Lebanon After 48 Years, With No Successor Force Agreed</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/notre-dame-beats-iowa-34-21-cotton-bowl-cfp-semifinals-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Carr Throws Three Touchdowns as Notre Dame Beats Iowa 34-21 in Cotton Bowl to Reach CFP Semifinals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/newsom-opts-california-federal-school-choice-tax-credit-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Newsom Opts California Into Federal School Choice Tax Credit Hours Before Deadline, Dividing Democrats</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://onnxews.com/story/judge-refuses-block-california-addictive-social-media-law-under-16-2027</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Orbit News Network</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>Judge Refuses to Block California Ban on Addictive Social Media Features for Children Under 16</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://onnxews.com/story/trump-revives-communist-control-act-cuba-ties-2027</loc>
     <news:news>
       <news:publication>
